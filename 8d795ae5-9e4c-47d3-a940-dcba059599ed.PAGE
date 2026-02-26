@@ -646,8 +646,6 @@ p_id => '45c5bfe4-1d10-44ec-ab87-0590a7f701bb'
 ,p_download_name => 'standart_report'
 ,p_csv_encoding => 'utf-8'
 ,p_download_formats => '{CSV,XLSX}'
-,p_enable_save_report => true
-,p_enable_save_public_report => true
 );
 call cmp.p_create_report_column(
 p_id => 'ae85e7df-df36-48fa-8b6e-42ad2c75cb4b'
