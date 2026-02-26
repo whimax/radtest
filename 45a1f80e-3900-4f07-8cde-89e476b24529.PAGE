@@ -1,4 +1,4 @@
--- XRAD_VERSION: 6.3.4.4.4.4
+-- XRAD_VERSION: 6.4.5.5.5.5
 -- NAME: 5020. Регионы
 -- ID: 45a1f80e-3900-4f07-8cde-89e476b24529
 -- TYPE: PAGE
@@ -410,6 +410,24 @@ p_id => '1ee0c8ec-bc32-4c24-abe8-04493e73730d'
 ,p_orientation => 'horizontal'
 );
 perform region.f_create_region(
+p_id => 'a6344663-64cb-4d7d-82a7-a0610f1bc963'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '261ddffc-4f6b-4a2b-8661-f20227ab1f8f'
+,p_position => 'body'
+,p_seq => 3
+,p_static_id => 'BREADCRUMBS'
+,p_title => 'BREADCRUMBS'
+,p_toggle => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+);
+perform region.f_create_region(
 p_id => '261ddffc-4f6b-4a2b-8661-f20227ab1f8f'
 ,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
 ,p_position => 'body'
@@ -742,6 +760,24 @@ p_id => 'f5459d76-c1b0-434c-a06f-51cca7901f5b'
 ,p_store_state => false
 );
 perform region.f_create_region(
+p_id => '6c2d01b9-d5f4-41d8-8dde-c57c0be2690e'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '261ddffc-4f6b-4a2b-8661-f20227ab1f8f'
+,p_position => 'body'
+,p_seq => 12
+,p_static_id => 'BUTTONS'
+,p_title => 'BUTTONS'
+,p_toggle => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": true, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+);
+perform region.f_create_region(
 p_id => 'e14901d1-e364-454a-a556-095f6d135988'
 ,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
 ,p_id_parent => '77804c98-66ca-4e39-b168-da821fe45d1d'
@@ -801,6 +837,29 @@ p_id => '1ca17ef8-19ae-43b8-96a8-7d7f7dbb21e2'
 ,p_source_type => 'TEXT'
 ,p_source_text => '<p>Регион содержащий форматированный html-текст.</p>
 <p>Используется для вывода текстовой информации, картинок и пр.</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => 'fbd26426-40e7-4b39-bb61-377451c805ac'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '6c2d01b9-d5f4-41d8-8dde-c57c0be2690e'
+,p_position => 'body'
+,p_seq => 13
+,p_static_id => 'BUTTONS_TEXT'
+,p_title => 'BUTTONS_TEXT'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Данный тип регионов служит для размещения кнопок.</p>
+<p>Используется чаще всего в футере модала.</p>'
 ,p_show_header => false
 ,p_start_new_row => true
 ,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
@@ -1340,61 +1399,6 @@ p_id => '1cf378af-60b4-4021-ab2a-fcc5dac89cf8'
 ,p_read_only_type => 'NEVER'
 ,p_required => false
 );
-perform region.f_create_region(
-p_id => 'a6344663-64cb-4d7d-82a7-a0610f1bc963'
-,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
-,p_id_parent => '261ddffc-4f6b-4a2b-8661-f20227ab1f8f'
-,p_position => 'body'
-,p_seq => 3
-,p_static_id => 'BREADCRUMBS'
-,p_title => 'BREADCRUMBS'
-,p_toggle => false
-,p_comp_type => 'WRAPPER'
-,p_condition_type => 'ALWAYS'
-,p_col_span => 12
-,p_show_header => true
-,p_start_new_row => true
-,p_settings => '{"border": false, "preset": null, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
-,p_id_source => 10
-);
-perform region.f_create_region(
-p_id => 'fbd26426-40e7-4b39-bb61-377451c805ac'
-,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
-,p_id_parent => '6c2d01b9-d5f4-41d8-8dde-c57c0be2690e'
-,p_position => 'body'
-,p_seq => 13
-,p_static_id => 'BUTTONS_TEXT'
-,p_title => 'BUTTONS_TEXT'
-,p_comp_type => 'HTML_TEXT'
-,p_condition_type => 'ALWAYS'
-,p_col_span => 0
-,p_source_type => 'TEXT'
-,p_source_text => '<p>Данный тип регионов служит для размещения кнопок.</p>
-<p>Используется чаще всего в футере модала.</p>'
-,p_show_header => false
-,p_start_new_row => true
-,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
-,p_id_source => 10
-);
-perform region.f_create_region(
-p_id => '6c2d01b9-d5f4-41d8-8dde-c57c0be2690e'
-,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
-,p_id_parent => '261ddffc-4f6b-4a2b-8661-f20227ab1f8f'
-,p_position => 'body'
-,p_seq => 12
-,p_static_id => 'BUTTONS'
-,p_title => 'BUTTONS'
-,p_toggle => true
-,p_active => false
-,p_comp_type => 'WRAPPER'
-,p_condition_type => 'ALWAYS'
-,p_col_span => 12
-,p_show_header => true
-,p_start_new_row => true
-,p_settings => '{"border": false, "preset": null, "padding": true, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
-,p_id_source => 10
-,p_store_state => false
-);
 call cmp.p_insert_saved_report(
 p_id => '4edb8bee-1525-4e56-b612-73bffde547b1'
 ,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
@@ -1503,6 +1507,7 @@ p_id => '77bb6983-568e-4bbf-8117-444fc2dc76c9'
 ,p_button_action => 'REDIRECT'
 ,p_id_source => 10
 ,p_skip_validations => false
+,p_set_loading => false
 );
 perform button.f_create_button(
 p_id => 'f29b4ad3-7e23-4465-bad9-9241b0e1fd8a'
@@ -1520,6 +1525,7 @@ p_id => 'f29b4ad3-7e23-4465-bad9-9241b0e1fd8a'
 ,p_button_action => 'REDIRECT'
 ,p_id_source => 10
 ,p_skip_validations => false
+,p_set_loading => false
 );
 perform button.f_create_button(
 p_id => '1d1d2fc7-4454-464f-a5a2-3eb1a3140768'
@@ -1537,6 +1543,7 @@ p_id => '1d1d2fc7-4454-464f-a5a2-3eb1a3140768'
 ,p_button_action => 'REDIRECT'
 ,p_id_source => 10
 ,p_skip_validations => false
+,p_set_loading => false
 );
 perform button.f_create_button(
 p_id => 'a09a2d0b-85d3-46c4-9bc4-2062b309b9e9'
@@ -1553,6 +1560,7 @@ p_id => 'a09a2d0b-85d3-46c4-9bc4-2062b309b9e9'
 ,p_button_action => 'SUBMIT'
 ,p_id_source => 10
 ,p_skip_validations => false
+,p_set_loading => false
 );
 perform button.f_create_button(
 p_id => '9e025fbe-3fa6-4837-b071-5a2dcd0be9ec'
@@ -1569,6 +1577,7 @@ p_id => '9e025fbe-3fa6-4837-b071-5a2dcd0be9ec'
 ,p_button_action => 'SUBMIT'
 ,p_id_source => 10
 ,p_skip_validations => false
+,p_set_loading => false
 );
 perform button.f_create_button(
 p_id => '570ac55f-87fd-4d99-ab20-4bab18df12f3'
@@ -1586,6 +1595,7 @@ p_id => '570ac55f-87fd-4d99-ab20-4bab18df12f3'
 ,p_button_action => 'REDIRECT'
 ,p_id_source => 10
 ,p_skip_validations => false
+,p_set_loading => false
 );
 perform button.f_create_button(
 p_id => 'd934f7d1-782e-4482-a82e-ae9ddd781cb0'
@@ -1602,6 +1612,7 @@ p_id => 'd934f7d1-782e-4482-a82e-ae9ddd781cb0'
 ,p_button_action => 'SUBMIT'
 ,p_id_source => 10
 ,p_skip_validations => false
+,p_set_loading => false
 );
 perform button.f_create_button(
 p_id => 'b6b99e60-5c88-4973-8274-c6b10a54c7b4'
@@ -1619,6 +1630,7 @@ p_id => 'b6b99e60-5c88-4973-8274-c6b10a54c7b4'
 ,p_button_action => 'REDIRECT'
 ,p_id_source => 10
 ,p_skip_validations => false
+,p_set_loading => false
 );
 perform button.f_create_button(
 p_id => '49162801-1182-4871-aa70-f6a0bb4f4212'
@@ -1636,6 +1648,7 @@ p_id => '49162801-1182-4871-aa70-f6a0bb4f4212'
 ,p_button_action => 'REDIRECT'
 ,p_id_source => 10
 ,p_skip_validations => false
+,p_set_loading => false
 );
 perform button.f_create_button(
 p_id => '2e4119d3-74e9-4cfd-b437-19340bb8a007'
@@ -1653,6 +1666,7 @@ p_id => '2e4119d3-74e9-4cfd-b437-19340bb8a007'
 ,p_button_action => 'REDIRECT'
 ,p_id_source => 10
 ,p_skip_validations => false
+,p_set_loading => false
 );
 perform button.f_create_button(
 p_id => '5b862d19-30f0-40e9-9924-0e2aa898619f'
@@ -1670,6 +1684,7 @@ p_id => '5b862d19-30f0-40e9-9924-0e2aa898619f'
 ,p_button_action => 'REDIRECT'
 ,p_id_source => 10
 ,p_skip_validations => false
+,p_set_loading => false
 );
 perform button.f_create_button(
 p_id => '865faedf-b3d1-4b8b-97c2-0383fec4da18'
@@ -1687,6 +1702,7 @@ p_id => '865faedf-b3d1-4b8b-97c2-0383fec4da18'
 ,p_button_action => 'REDIRECT'
 ,p_id_source => 10
 ,p_skip_validations => false
+,p_set_loading => false
 );
 if exists(select from page.t_folders where id = 4) then
 call page.p_add_page_to_folder(

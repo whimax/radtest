@@ -1,0 +1,61 @@
+-- XRAD_VERSION: 6.4.5.5.5.5
+-- NAME: 123235234. Demo
+-- ID: 4e2feab6-ad2b-4186-824a-76d2dadfff69
+-- TYPE: PAGE
+
+do
+$xrad_exp$
+BEGIN
+SET CONSTRAINTS ALL DEFERRED ;
+perform set_config('xrad.export','true',true);
+call page.p_delete_page('4e2feab6-ad2b-4186-824a-76d2dadfff69');
+perform page.f_create_page(
+p_id => '4e2feab6-ad2b-4186-824a-76d2dadfff69'
+,p_page_name => 'Demo'
+,p_page_num => 123235234
+,p_page_mode => 'SIDEBAR'
+,p_is_public => false
+,p_created_by => 'ADMIN'
+,p_page_protection => false
+);
+perform region.f_create_region(
+p_id => '0fc2e377-7aad-4ad0-b93b-5b45b5dbb5e7'
+,p_id_page => '4e2feab6-ad2b-4186-824a-76d2dadfff69'
+,p_position => 'body'
+,p_seq => 10
+,p_static_id => 'REGION_E71T46LD60'
+,p_title => 'New region'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform button.f_create_button(
+p_id => 'c091c8fa-4416-4cb0-88d7-fee8778c3269'
+,p_id_page => '4e2feab6-ad2b-4186-824a-76d2dadfff69'
+,p_id_region => '0fc2e377-7aad-4ad0-b93b-5b45b5dbb5e7'
+,p_sequence => 10
+,p_name => 'BUTTON_R0XXSQ42WG'
+,p_static_id => 'BUTTON_AXJG4T6EIN'
+,p_condition_type => 'ALWAYS'
+,p_position => 'left-body'
+,p_location => 'REGION'
+,p_button_action => 'SUBMIT'
+,p_id_source => 10
+,p_skip_validations => false
+,p_set_loading => false
+);
+if exists(select from page.t_folders where id = 39) then
+call page.p_add_page_to_folder(
+p_id_folder => 39
+,p_page_num => 123235234
+);
+end if;
+END;
+$xrad_exp$
