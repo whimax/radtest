@@ -82,24 +82,6 @@ p_id => 'fa348ebc-3e20-423f-a3e3-b7ae96daea42'
 ,p_start_new_row => true
 ,p_id_source => 10
 );
-perform region.f_create_region(
-p_id => 'ee35e1a8-2bc1-40ed-9379-211459143a92'
-,p_id_page => '7b66e7f0-174d-4314-a2ec-229df2a289cb'
-,p_position => 'footer'
-,p_seq => 10
-,p_static_id => 'REGION_WPXKZ8BMEM'
-,p_title => 'New region'
-,p_toggle => false
-,p_active => false
-,p_comp_type => 'WRAPPER'
-,p_condition_type => 'ALWAYS'
-,p_col_span => 12
-,p_show_header => true
-,p_start_new_row => true
-,p_id_source => 10
-,p_generic_columns => false
-,p_store_state => false
-);
 perform item.f_create_page_item(
 p_id => 'fc4c341e-71a7-4779-9524-5305a31437b5'
 ,p_id_page => '7b66e7f0-174d-4314-a2ec-229df2a289cb'
