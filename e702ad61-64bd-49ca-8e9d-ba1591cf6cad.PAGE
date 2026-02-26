@@ -1,0 +1,514 @@
+-- XRAD_VERSION: 6.4.5.5.5.5
+-- NAME: 5500. xREPORTS - генерация
+-- ID: e702ad61-64bd-49ca-8e9d-ba1591cf6cad
+-- TYPE: PAGE
+
+do
+$xrad_exp$
+BEGIN
+SET CONSTRAINTS ALL DEFERRED ;
+perform set_config('xrad.export','true',true);
+call page.p_delete_page('e702ad61-64bd-49ca-8e9d-ba1591cf6cad');
+perform page.f_create_page(
+p_id => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_page_name => 'xREPORTS - генерация'
+,p_page_num => 5500
+,p_page_mode => 'SIDEBAR'
+,p_id_auth => 2
+,p_inline_css => '#CONTAINER_1 .app-region__container {
+    margin-left: 0;
+    max-width: 800px;
+}
+'
+,p_is_public => false
+,p_created_by => 'ADMIN'
+,p_page_protection => false
+);
+perform region.f_create_region(
+p_id => '75fb9b15-c6b2-4101-bd98-b5dde864a14b'
+,p_id_page => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_position => 'body'
+,p_seq => 30
+,p_static_id => 'REGION_FRZ5N6PSNI'
+,p_title => 'Интеграция с сервером отчетов'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": true, "padding": true, "boxShadow": true, "background": true, "containerWidth": 1280, "footerSeparated": false, "headerSeparated": true, "containerCentered": true}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => 'd9d9cce1-c626-4561-88b1-fa5210b1efa9'
+,p_id_page => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_position => 'body'
+,p_seq => 20
+,p_static_id => 'REGION_CJATHY8WLU'
+,p_title => 'Методы скачивания файла посредством JavaScript (XHR)'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": true, "padding": true, "boxShadow": true, "background": true, "containerWidth": 1280, "footerSeparated": false, "headerSeparated": true, "containerCentered": true}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '5692b65f-0e76-4fed-b3f5-bb51c5fb62be'
+,p_id_page => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_position => 'top'
+,p_seq => 1
+,p_static_id => 'BREADCRUMB'
+,p_title => 'BREADCRUMB'
+,p_comp_type => 'BREADCRUMBS'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_source_type => 'LIST'
+,p_id_list => 9
+,p_class => 'region-slot-bordered-bottom'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '5b3ffd64-45bb-4088-9c03-80e36af6da62'
+,p_id_page => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_id_parent => 'da135db5-b229-411b-8bc1-0078a953a497'
+,p_position => 'body'
+,p_seq => 10
+,p_static_id => 'REPORT'
+,p_title => 'REPORT'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'FORM'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 6
+,p_show_header => false
+,p_start_new_row => false
+,p_settings => '{"border": false, "preset": null, "padding": true, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => 'b097a1e8-c70c-4b55-b5fa-0ec74656ddfd'
+,p_id_page => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_id_parent => 'da135db5-b229-411b-8bc1-0078a953a497'
+,p_position => 'body'
+,p_seq => 1
+,p_static_id => 'REGION_0P9X90BUSK'
+,p_title => 'Описание'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 6
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Основными функциями сервера отчетов являются:</p>
+<ul>
+    <li>генерация отчетов в форматах DOCX, XLSX, PDF;</li>
+    <li>объединение PDF-документов;</li>
+    <li>формирование на основе ранее сформированного PDF-документа печатной формы в формате PDF со штампом.</li>
+</ul>'
+,p_show_header => false
+,p_start_new_row => false
+,p_settings => '{"border": false, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => 'c9f82df3-a4ed-4043-aa2c-306ed43b4361'
+,p_id_page => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_id_parent => 'd9d9cce1-c626-4561-88b1-fa5210b1efa9'
+,p_position => 'body'
+,p_seq => 20
+,p_static_id => 'REGION_S7YNSHDDJZ'
+,p_title => 'Кнопки'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'BUTTONS'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_show_header => false
+,p_start_new_row => false
+,p_settings => '{"border": false, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '265bee0a-853c-4592-b6f9-08ef3bc5f087'
+,p_id_page => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_id_parent => '75fb9b15-c6b2-4101-bd98-b5dde864a14b'
+,p_position => 'body'
+,p_seq => 10
+,p_static_id => 'REGION_KA78OKD37G'
+,p_title => 'Описание'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Начиная с версии 5.1.2 была добавлена нативная интеграция xRAD с сервером отчетов xREPORTS, что позволяет формировать и загружать XSLX документы из региона типа "Отчеты" наподобие CSV.</p>
+<p>Для интеграции необходимо в основных настройках указать ссылку на сервер отчетов.</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": false, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => 'cb5a7e97-0d58-475a-9f60-dc479336cf5e'
+,p_id_page => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_id_parent => 'd9d9cce1-c626-4561-88b1-fa5210b1efa9'
+,p_position => 'body'
+,p_seq => 10
+,p_static_id => 'REGION_XCXCQEFKYC'
+,p_title => 'Описание'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Скачивание файла посредством jsAPI.download в замен redirect для отслеживания прогресса скачивания файла и устновки блокировоки регионов, кнопок.</p>
+<p>Скачивание файлов доступно двумя способами:</p>
+<ul>
+  <li>Процессинг загрузки файла</li>
+  <li>Метод jsAPI.download</li>
+</ul>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": false, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => 'da135db5-b229-411b-8bc1-0078a953a497'
+,p_id_page => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_position => 'body'
+,p_seq => 10
+,p_static_id => 'CONTAINER_1'
+,p_title => 'Сервер отчетов (классический метод скачивания файла)'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": true, "preset": null, "padding": true, "boxShadow": true, "background": true, "containerWidth": 1280, "footerSeparated": false, "headerSeparated": true, "containerCentered": true}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => 'e21009c4-745f-4f2e-954b-fd4b60a13672'
+,p_id_page => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_id_parent => '75fb9b15-c6b2-4101-bd98-b5dde864a14b'
+,p_position => 'body'
+,p_seq => 20
+,p_static_id => 'REGION_Z4NMGFR2B7'
+,p_title => 'Отчет'
+,p_active => false
+,p_comp_type => 'REPORT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 6
+,p_source_type => 'SQL'
+,p_source_text => 'select
+  last_name,
+  first_name,
+  email
+from cli.t_clients
+order by id
+limit 50'
+,p_show_header => false
+,p_start_new_row => false
+,p_settings => '{"border": true, "padding": false, "boxShadow": true, "background": true, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+call cmp.p_create_report(
+p_id => 'e21009c4-745f-4f2e-954b-fd4b60a13672'
+,p_id_page => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_enable_search => true
+,p_enable_heading => true
+,p_enable_pagination => true
+,p_row_limit => 5
+,p_appearance => 'STANDART'
+,p_enable_actions => true
+,p_stripes => true
+,p_hover => true
+,p_cell_padding => true
+,p_row_border => true
+,p_head_wrap => true
+,p_cell_wrap => true
+,p_enable_download => true
+,p_download_name => 'excel_from_report'
+,p_download_formats => '{XLSX}'
+);
+call cmp.p_create_report_column(
+p_id => 'f681823a-d52b-48d5-9471-fc793a434b02'
+,p_id_region => 'e21009c4-745f-4f2e-954b-fd4b60a13672'
+,p_query_column_id => 1
+,p_column_alias => 'last_name'
+,p_column_display_seq => 10
+,p_column_heading => 'Фамилия'
+,p_column_type => 'TEXT'
+,p_sortable => true
+,p_searchable => true
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+call cmp.p_create_report_column(
+p_id => '54537590-8958-4231-a06b-f0e92ba2a58e'
+,p_id_region => 'e21009c4-745f-4f2e-954b-fd4b60a13672'
+,p_query_column_id => 2
+,p_column_alias => 'first_name'
+,p_column_display_seq => 20
+,p_column_heading => 'Имя'
+,p_column_type => 'TEXT'
+,p_sortable => true
+,p_searchable => true
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+call cmp.p_create_report_column(
+p_id => '9bbaba6f-a534-4d1c-97b1-7f69cedcb731'
+,p_id_region => 'e21009c4-745f-4f2e-954b-fd4b60a13672'
+,p_query_column_id => 3
+,p_column_alias => 'email'
+,p_column_display_seq => 30
+,p_column_heading => 'Почта'
+,p_column_type => 'TEXT'
+,p_sortable => true
+,p_searchable => true
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+call cmp.p_insert_saved_report(
+p_id => '551900f0-f48b-467a-9bd1-225620e5d705'
+,p_id_page => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_id_region => 'e21009c4-745f-4f2e-954b-fd4b60a13672'
+,p_app_user => 'XRAD_DEFAULT'
+,p_report_seq => 10
+,p_is_private => false
+,p_is_default => true
+,p_report_columns => '{last_name,first_name,email}'
+);
+perform item.f_create_page_item(
+p_id => '919a116f-c89f-4848-8b9d-6dcfc9a776f2'
+,p_id_page => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_id_region => '5b3ffd64-45bb-4088-9c03-80e36af6da62'
+,p_name => 'P5500_REPORTS'
+,p_type => 'SELECT'
+,p_label => 'Выберите отчет'
+,p_required => false
+,p_lov => 'SELECT rl.commentary, rl.code
+FROM rep.t_report_list rl'
+,p_is_temp => false
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_seq => 1
+,p_start_new_row => true
+,p_read_only_type => 'NEVER'
+,p_id_source => 10
+,p_protection_level => 'N'
+);
+perform button.f_create_button(
+p_id => 'fe12a005-2209-4954-9e28-67fb10e9e02b'
+,p_id_page => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_id_region => '5b3ffd64-45bb-4088-9c03-80e36af6da62'
+,p_sequence => 10
+,p_name => 'GO'
+,p_static_id => 'DOWNLOAD_REPORT'
+,p_alias => 'Сформировать'
+,p_condition_type => 'ALWAYS'
+,p_position => 'bottom-fluid'
+,p_class => 'btn-primary btn-lg'
+,p_location => 'REGION'
+,p_button_action => 'SUBMIT'
+,p_id_source => 10
+,p_skip_validations => false
+,p_set_loading => false
+);
+perform button.f_create_button(
+p_id => 'bdc5a683-fb07-4df7-8f77-131ea1ad3942'
+,p_id_page => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_id_region => 'c9f82df3-a4ed-4043-aa2c-306ed43b4361'
+,p_sequence => 10
+,p_name => 'REGULAR_DOWNLOAD'
+,p_static_id => 'DOWNLOAD_REPORT'
+,p_alias => 'Простая загрузка'
+,p_condition_type => 'ALWAYS'
+,p_position => 'bottom-fluid'
+,p_class => 'btn-primary'
+,p_location => 'REGION'
+,p_button_action => 'SUBMIT'
+,p_id_source => 10
+,p_skip_validations => false
+,p_set_loading => false
+);
+perform button.f_create_button(
+p_id => '743115ce-545d-4aff-aeb6-d1db43b35725'
+,p_id_page => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_id_region => 'c9f82df3-a4ed-4043-aa2c-306ed43b4361'
+,p_sequence => 20
+,p_name => 'XHR_DOWNLOAD'
+,p_static_id => 'XHR_DOWNLOAD'
+,p_alias => 'Динамическая загрузка'
+,p_condition_type => 'ALWAYS'
+,p_position => 'bottom-fluid'
+,p_class => 'btn-primary'
+,p_location => 'REGION'
+,p_button_action => 'DYNAMIC'
+,p_id_source => 10
+,p_skip_validations => false
+);
+call page.p_create_page_branch(
+p_id => '48928146-3a17-40e0-b8b1-576a3896ca81'
+,p_id_page => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_branch_name => 'DOWNLOAD_REPORT'
+,p_branch_type => 'REDIRECT_URL'
+,p_branch_action => '/pghs/download?page=5500&request=DOWNLOAD_REPORT'
+,p_branch_seq => 2
+,p_condition_type => 'SQL_EXPRESSION'
+,p_condition_first => '$1 IN (''DOWNLOAD_REPORT'')'
+,p_condition_first_input => '{REQUEST}'
+,p_branch_point => 'PROCESS'
+,p_id_source => 10
+);
+call page.p_create_page_download(
+p_id => 'b3e53391-c81d-48cb-831c-d4ceb604b04b'
+,p_id_page => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_source => 'SELECT file_name, p_blob file_content, mime_type FROM rep.f_run($1::VARCHAR)'
+,p_source_input => '{P5500_REPORTS}'
+,p_file_name_column => 'file_name'
+,p_file_content_column => 'file_content'
+,p_mime_type_column => 'mime_type'
+,p_content_disposition => 'attachment'
+,p_request_name => 'DOWNLOAD_REPORT'
+,p_download_name => 'DOWNLOAD_PROCESS'
+,p_download_seq => 10
+,p_id_source => 10
+,p_source_type => 'SQL'
+);
+call page.p_create_page_validation(
+p_id => 'aac95b84-f45f-41bc-89fd-c30a1c91e32d'
+,p_id_page => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_validation_name => 'IS_REPORT_CHOOSED'
+,p_validation_sequence => 10
+,p_validation_first => 'P5500_REPORTS'
+,p_validation_type => 'ITEM_IS_NOT_NULL'
+,p_associated_item => '919a116f-c89f-4848-8b9d-6dcfc9a776f2'
+,p_error_message => 'Выберите отчет для генерации'
+,p_condition_type => 'EXISTS'
+,p_condition_first => 'SELECT 1
+WHERE $1 = ''DOWNLOAD_REPORT'''
+,p_condition_first_input => '{REQUEST}'
+,p_condition_scope => 'ONCE'
+,p_id_source => 10
+,p_always_execute => true
+);
+perform da.f_create_event(
+p_id => 'c71a2fbf-dcf9-445b-b6c0-e88d04ee5fc6'
+,p_id_page => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_event_name => 'XHR_DOWNLOAD'
+,p_event_sequence => 10
+,p_triggering_element_type => 'BUTTON'
+,p_triggering_button_id => '743115ce-545d-4aff-aeb6-d1db43b35725'
+,p_bind_event_type => 'click'
+,p_condition_type => 'ALWAYS'
+,p_id_source => 10
+);
+perform da.f_create_action(
+p_id => '0071bc67-0877-4561-9b16-526971f97283'
+,p_id_event => 'c71a2fbf-dcf9-445b-b6c0-e88d04ee5fc6'
+,p_id_page => 'e702ad61-64bd-49ca-8e9d-ba1591cf6cad'
+,p_init_on_load => false
+,p_code => 'const el = "XHR_DOWNLOAD";
+jsAPI.component(el).properties({loading: true});
+/*
+jsAPI.download({
+    processor: "xhr",
+    url: "/pghs/download",
+    data: { request: "DOWNLOAD_REPORT", page: 5500 },
+    onSuccess: res => {
+      jsAPI.component(el).properties({loading: false});
+      jsAPI.notification.success("Скачивание файла завершено!");
+    },
+    onError: (err, raw) => {
+      jsAPI.component(el).properties({loading: false});
+      console.error("Ой, что-то не так!", err, raw);
+      jsAPI.notification.error("Не удалось скачать файл!");
+    },
+    onProgress: (progressEvent) => {
+      const val = parseInt(progressEvent.loaded / progressEvent.total * 100);
+      if(val > progress) {
+        progress = val;
+        const text = `Загружено ${progress}%`;
+        console.log(text)
+        jsAPI.notification.info(text)
+      }
+    }
+})
+*/
+jsAPI.download({
+    request: "DOWNLOAD_REPORT",
+    data: {page: 5500},
+    onSuccess: res => {
+      jsAPI.component(el).properties({loading: false});
+      jsAPI.notification.success("Скачивание файла завершено!");
+    },
+    onError: (err, raw) => {
+      jsAPI.component(el).properties({loading: false});
+      console.error("Ой, что-то не так!", err, raw);
+      jsAPI.notification.error("Не удалось скачать файл!");
+    },
+    onProgress: (progressEvent) => {
+      const val = parseInt(progressEvent.loaded / progressEvent.total * 100);
+      if(val > progress) {
+        progress = val;
+        const text = `Загружено ${progress}%`;
+        console.log(text)
+        jsAPI.notification.info(text)
+      }
+    }
+})
+let progress = 0; '
+,p_sequence => 10
+);
+if exists(select from page.t_folders where id = 32) then
+call page.p_add_page_to_folder(
+p_id_folder => 32
+,p_page_num => 5500
+);
+end if;
+END;
+$xrad_exp$

@@ -1,4 +1,4 @@
--- XRAD_VERSION: 6.3.4.4.4.4
+-- XRAD_VERSION: 6.4.5.5.5.5
 -- NAME: 1000. Главная
 -- ID: f8a4d019-89e4-4ec6-82bc-add1851ffe89
 -- TYPE: PAGE
@@ -37,295 +37,11 @@ p_id => '08186d77-2ec3-47f5-a1c1-54fdf3ce05ee'
 ,p_store_state => false
 );
 perform region.f_create_region(
-p_id => '916c425a-b95b-45dc-a944-7ac8a127fecb'
-,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
-,p_id_parent => '91463b26-a5db-4464-9b80-56a3714f2e0e'
-,p_position => 'body'
-,p_seq => 10
-,p_static_id => 'REGION_31DI62O5LN'
-,p_title => 'xDAC'
-,p_comp_type => 'CARDS'
-,p_condition_type => 'SQL_EXPRESSION'
-,p_condition_first => 'roles.f$rls(''5400'',users.f$_usr_id($1))'
-,p_condition_first_input => '{APP_USER}'
-,p_col_span => 12
-,p_id_list => 41
-,p_show_header => false
-,p_start_new_row => true
-,p_settings => '{"border": false, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
-,p_id_source => 10
-,p_generic_columns => false
-,p_store_state => false
-);
-call cmp.p_create_card(
-p_id => '916c425a-b95b-45dc-a944-7ac8a127fecb'
-,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
-,p_theme => 'block'
-,p_columns => '3'
-);
-perform region.f_create_region(
-p_id => 'af71ee37-7f4a-4b6e-9b12-b7f4ac37570b'
-,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
-,p_id_parent => 'e0f36500-a3be-4222-bb36-dfd1bd4fbd94'
-,p_position => 'body'
-,p_seq => 10
-,p_static_id => 'EQNC4BUQK8'
-,p_title => 'xREPORTS'
-,p_comp_type => 'CARDS'
-,p_condition_type => 'SQL_EXPRESSION'
-,p_condition_first => 'roles.f$rls(''5500'',users.f$_usr_id($1)) or
-roles.f$rls(''5550'',users.f$_usr_id($1))'
-,p_condition_first_input => '{APP_USER}'
-,p_col_span => 12
-,p_id_list => 40
-,p_show_header => false
-,p_start_new_row => true
-,p_settings => '{"border": false, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
-,p_id_source => 10
-,p_generic_columns => false
-,p_store_state => false
-);
-call cmp.p_create_card(
-p_id => 'af71ee37-7f4a-4b6e-9b12-b7f4ac37570b'
-,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
-,p_theme => 'block'
-,p_columns => '3'
-);
-perform region.f_create_region(
-p_id => '91463b26-a5db-4464-9b80-56a3714f2e0e'
-,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
-,p_id_parent => '08186d77-2ec3-47f5-a1c1-54fdf3ce05ee'
-,p_position => 'body'
-,p_seq => 130
-,p_static_id => 'YRNKZFSL4V'
-,p_title => 'xDAC'
-,p_toggle => false
-,p_comp_type => 'WRAPPER'
-,p_condition_type => 'SQL_EXPRESSION'
-,p_condition_first => 'roles.f$rls(''5400'',users.f$_usr_id($1)) or
-roles.f$rls(''5500'',users.f$_usr_id($1)) or
-roles.f$rls(''5550'',users.f$_usr_id($1))'
-,p_condition_first_input => '{APP_USER}'
-,p_col_span => 12
-,p_show_header => true
-,p_start_new_row => true
-,p_settings => '{"border": false, "preset": null, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
-,p_id_source => 10
-,p_generic_columns => false
-,p_store_state => false
-);
-perform region.f_create_region(
-p_id => 'b757ce40-0827-4ff0-971f-d99659551fe3'
-,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
-,p_id_parent => '08186d77-2ec3-47f5-a1c1-54fdf3ce05ee'
-,p_position => 'body'
-,p_seq => 50
-,p_static_id => 'MENU1'
-,p_title => 'Разметка'
-,p_comp_type => 'CARDS'
-,p_condition_type => 'ALWAYS'
-,p_col_span => 12
-,p_source_type => 'LIST'
-,p_id_list => 30
-,p_show_header => true
-,p_start_new_row => true
-,p_settings => '{"border": false, "preset": null, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
-,p_id_source => 10
-,p_generic_columns => false
-,p_store_state => false
-);
-call cmp.p_create_card(
-p_id => 'b757ce40-0827-4ff0-971f-d99659551fe3'
-,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
-,p_theme => 'block'
-,p_columns => '2'
-);
-perform region.f_create_region(
-p_id => '8fbe3a46-7340-42c2-a9f1-8d2035bb6656'
-,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
-,p_id_parent => '08186d77-2ec3-47f5-a1c1-54fdf3ce05ee'
-,p_position => 'body'
-,p_seq => 120
-,p_static_id => 'MARIE3463G'
-,p_title => 'Иконки'
-,p_toggle => false
-,p_comp_type => 'CARDS'
-,p_condition_type => 'SQL_EXPRESSION'
-,p_condition_first => 'roles.f$rls(''5104'',users.f$_usr_id($1)) or
-roles.f$rls(''5105'',users.f$_usr_id($1)) or
-roles.f$rls(''5106'',users.f$_usr_id($1))'
-,p_condition_first_input => '{APP_USER}'
-,p_col_span => 12
-,p_id_list => 39
-,p_show_header => true
-,p_start_new_row => true
-,p_settings => '{"border": false, "preset": null, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
-,p_id_source => 10
-,p_generic_columns => false
-,p_store_state => false
-);
-call cmp.p_create_card(
-p_id => '8fbe3a46-7340-42c2-a9f1-8d2035bb6656'
-,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
-,p_theme => 'block'
-,p_columns => '3'
-);
-perform region.f_create_region(
-p_id => 'dce2e63b-5f39-41f2-b8a9-85c2acc7e39c'
-,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
-,p_id_parent => '08186d77-2ec3-47f5-a1c1-54fdf3ce05ee'
-,p_position => 'body'
-,p_seq => 70
-,p_static_id => 'REGION_AG0FXDJLQ9'
-,p_title => 'Дополнительно'
-,p_toggle => false
-,p_comp_type => 'CARDS'
-,p_condition_type => 'ALWAYS'
-,p_col_span => 12
-,p_id_list => 28
-,p_show_header => true
-,p_start_new_row => true
-,p_settings => '{"border": false, "preset": null, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
-,p_id_source => 10
-,p_generic_columns => false
-,p_store_state => false
-);
-call cmp.p_create_card(
-p_id => 'dce2e63b-5f39-41f2-b8a9-85c2acc7e39c'
-,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
-,p_theme => 'block'
-,p_columns => '4'
-);
-perform region.f_create_region(
-p_id => '1e2114dc-3edd-4f24-8e73-5696ba00cfae'
-,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
-,p_id_parent => '08186d77-2ec3-47f5-a1c1-54fdf3ce05ee'
-,p_position => 'body'
-,p_seq => 80
-,p_static_id => 'LYTMDUAQA6'
-,p_title => 'Фронтенд'
-,p_toggle => false
-,p_comp_type => 'CARDS'
-,p_condition_type => 'SQL_EXPRESSION'
-,p_condition_first => 'roles.f$rls(''5200'',users.f$_usr_id($1)) or
-roles.f$rls(''5210'',users.f$_usr_id($1)) or
-roles.f$rls(''5220'',users.f$_usr_id($1))'
-,p_condition_first_input => '{APP_USER}'
-,p_col_span => 12
-,p_id_list => 35
-,p_show_header => true
-,p_start_new_row => true
-,p_settings => '{"border": false, "preset": null, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
-,p_id_source => 10
-,p_generic_columns => false
-,p_store_state => false
-);
-call cmp.p_create_card(
-p_id => '1e2114dc-3edd-4f24-8e73-5696ba00cfae'
-,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
-,p_theme => 'block'
-,p_columns => '5'
-);
-perform region.f_create_region(
-p_id => 'e0f36500-a3be-4222-bb36-dfd1bd4fbd94'
-,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
-,p_id_parent => '08186d77-2ec3-47f5-a1c1-54fdf3ce05ee'
-,p_position => 'body'
-,p_seq => 140
-,p_static_id => 'REGION_D73I4Z93ZC'
-,p_title => 'xREPORTS'
-,p_toggle => false
-,p_active => false
-,p_comp_type => 'WRAPPER'
-,p_condition_type => 'ALWAYS'
-,p_col_span => 12
-,p_show_header => true
-,p_start_new_row => true
-,p_settings => '{"border": false, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
-,p_id_source => 10
-,p_generic_columns => false
-,p_store_state => false
-);
-perform region.f_create_region(
-p_id => '1d4013e3-821e-4f00-a71f-c394397802ea'
-,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
-,p_id_parent => '08186d77-2ec3-47f5-a1c1-54fdf3ce05ee'
-,p_position => 'body'
-,p_seq => 20
-,p_static_id => 'REGION_524MTQFJQT'
-,p_title => 'Инфо'
-,p_toggle => false
-,p_active => false
-,p_comp_type => 'HTML_TEXT'
-,p_condition_type => 'ALWAYS'
-,p_col_span => 12
-,p_source_type => 'TEXT'
-,p_source_text => '<p>Демо стенд содержит более 300 примеров использования XSQUARE - LCDP </p>
-<p>Проверьте и оцените адаптивность компонентов приложения, открыв Демостенд на Вашем мобильном устройстве!</p>
-<p>Для получения Демо виртуальной машины в виде OVF формата напишите запрос на info@xsquare.ru</p>
-'
-,p_show_header => true
-,p_start_new_row => true
-,p_id_source => 10
-,p_generic_columns => false
-,p_store_state => false
-);
-perform region.f_create_region(
-p_id => '95c49c2d-e3b4-478a-a132-5bc65c81d952'
-,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
-,p_id_parent => '08186d77-2ec3-47f5-a1c1-54fdf3ce05ee'
-,p_position => 'body'
-,p_seq => 60
-,p_static_id => 'MENU_SECOND'
-,p_title => 'Компоненты'
-,p_comp_type => 'CARDS'
-,p_condition_type => 'ALWAYS'
-,p_col_span => 12
-,p_id_list => 31
-,p_show_header => true
-,p_start_new_row => true
-,p_settings => '{"border": false, "preset": null, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
-,p_id_source => 10
-,p_generic_columns => false
-,p_store_state => false
-);
-call cmp.p_create_card(
-p_id => '95c49c2d-e3b4-478a-a132-5bc65c81d952'
-,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
-,p_theme => 'block'
-,p_columns => '3'
-);
-perform region.f_create_region(
-p_id => 'cecd319e-32f7-42ab-a26b-c8a7e705e7c3'
-,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
-,p_id_parent => '08186d77-2ec3-47f5-a1c1-54fdf3ce05ee'
-,p_position => 'body'
-,p_seq => 30
-,p_static_id => 'REGION_RJG4J4P2DF'
-,p_title => 'Не авторизован'
-,p_toggle => false
-,p_active => false
-,p_comp_type => 'HTML_TEXT'
-,p_condition_type => 'SQL_EXPRESSION'
-,p_condition_first => '$1::VARCHAR = ''nobody''
-'
-,p_condition_first_input => '{APP_USER}'
-,p_col_span => 12
-,p_source_type => 'TEXT'
-,p_source_text => '<p><b>Вы не авторизованы!</b> Войдите в систему для доступа ко всем страницам приложения!</p>'
-,p_show_header => false
-,p_start_new_row => true
-,p_settings => '{"border": false, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
-,p_id_source => 10
-,p_generic_columns => false
-,p_store_state => false
-);
-perform region.f_create_region(
 p_id => '906d79b1-bcab-4242-9230-0167137544bb'
 ,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
 ,p_id_parent => '08186d77-2ec3-47f5-a1c1-54fdf3ce05ee'
 ,p_position => 'body'
-,p_seq => 90
+,p_seq => 80
 ,p_static_id => 'REGION_QSH8P30AMB'
 ,p_title => 'Процессинг'
 ,p_toggle => false
@@ -353,11 +69,219 @@ p_id => '906d79b1-bcab-4242-9230-0167137544bb'
 ,p_columns => '4'
 );
 perform region.f_create_region(
-p_id => 'c461e221-fdd2-4fe3-a78f-84cdc5b08636'
+p_id => 'dce2e63b-5f39-41f2-b8a9-85c2acc7e39c'
+,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
+,p_id_parent => '08186d77-2ec3-47f5-a1c1-54fdf3ce05ee'
+,p_position => 'body'
+,p_seq => 60
+,p_static_id => 'REGION_AG0FXDJLQ9'
+,p_title => 'Дополнительно'
+,p_toggle => false
+,p_comp_type => 'CARDS'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_id_list => 28
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+call cmp.p_create_card(
+p_id => 'dce2e63b-5f39-41f2-b8a9-85c2acc7e39c'
+,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
+,p_theme => 'block'
+,p_columns => '4'
+);
+perform region.f_create_region(
+p_id => '1e2114dc-3edd-4f24-8e73-5696ba00cfae'
+,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
+,p_id_parent => '08186d77-2ec3-47f5-a1c1-54fdf3ce05ee'
+,p_position => 'body'
+,p_seq => 70
+,p_static_id => 'LYTMDUAQA6'
+,p_title => 'Фронтенд'
+,p_toggle => false
+,p_comp_type => 'CARDS'
+,p_condition_type => 'SQL_EXPRESSION'
+,p_condition_first => 'roles.f$rls(''5200'',users.f$_usr_id($1)) or
+roles.f$rls(''5210'',users.f$_usr_id($1)) or
+roles.f$rls(''5220'',users.f$_usr_id($1))'
+,p_condition_first_input => '{APP_USER}'
+,p_col_span => 12
+,p_id_list => 35
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+call cmp.p_create_card(
+p_id => '1e2114dc-3edd-4f24-8e73-5696ba00cfae'
+,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
+,p_theme => 'block'
+,p_columns => '5'
+);
+perform region.f_create_region(
+p_id => '916c425a-b95b-45dc-a944-7ac8a127fecb'
+,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
+,p_id_parent => '91463b26-a5db-4464-9b80-56a3714f2e0e'
+,p_position => 'body'
+,p_seq => 10
+,p_static_id => 'REGION_31DI62O5LN'
+,p_title => 'xDAC'
+,p_comp_type => 'CARDS'
+,p_condition_type => 'SQL_EXPRESSION'
+,p_condition_first => 'roles.f$rls(''5400'',users.f$_usr_id($1))'
+,p_condition_first_input => '{APP_USER}'
+,p_col_span => 12
+,p_id_list => 41
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": false, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+call cmp.p_create_card(
+p_id => '916c425a-b95b-45dc-a944-7ac8a127fecb'
+,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
+,p_theme => 'block'
+,p_columns => '3'
+);
+perform region.f_create_region(
+p_id => 'e0f36500-a3be-4222-bb36-dfd1bd4fbd94'
+,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
+,p_id_parent => '08186d77-2ec3-47f5-a1c1-54fdf3ce05ee'
+,p_position => 'body'
+,p_seq => 130
+,p_static_id => 'REGION_D73I4Z93ZC'
+,p_title => 'xREPORTS'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": false, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '1d4013e3-821e-4f00-a71f-c394397802ea'
+,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
+,p_id_parent => '08186d77-2ec3-47f5-a1c1-54fdf3ce05ee'
+,p_position => 'body'
+,p_seq => 10
+,p_static_id => 'REGION_524MTQFJQT'
+,p_title => 'Инфо'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Демо стенд содержит более 300 примеров использования XSQUARE - LCDP </p>
+<p>Проверьте и оцените адаптивность компонентов приложения, открыв Демостенд на Вашем мобильном устройстве!</p>
+<p>Для получения Демо виртуальной машины в виде OVF формата напишите запрос на info@xsquare.ru</p>
+'
+,p_show_header => true
+,p_start_new_row => true
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => 'b757ce40-0827-4ff0-971f-d99659551fe3'
 ,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
 ,p_id_parent => '08186d77-2ec3-47f5-a1c1-54fdf3ce05ee'
 ,p_position => 'body'
 ,p_seq => 40
+,p_static_id => 'MENU1'
+,p_title => 'Разметка'
+,p_comp_type => 'CARDS'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_source_type => 'LIST'
+,p_id_list => 30
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+call cmp.p_create_card(
+p_id => 'b757ce40-0827-4ff0-971f-d99659551fe3'
+,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
+,p_theme => 'block'
+,p_columns => '2'
+);
+perform region.f_create_region(
+p_id => '2e9d19df-310a-49b3-bc3b-1de8489f7226'
+,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
+,p_id_parent => '08186d77-2ec3-47f5-a1c1-54fdf3ce05ee'
+,p_position => 'body'
+,p_seq => 90
+,p_static_id => 'REGION_55GBJC4LBW'
+,p_title => 'Элементы xRAD'
+,p_toggle => false
+,p_comp_type => 'CARDS'
+,p_condition_type => 'SQL_EXPRESSION'
+,p_condition_first => 'roles.f$rls(''6100'',users.f$_usr_id($1)) or
+roles.f$rls(''6200'',users.f$_usr_id($1)) or
+roles.f$rls(''6300'',users.f$_usr_id($1))'
+,p_condition_first_input => '{APP_USER}'
+,p_col_span => 12
+,p_id_list => 37
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+call cmp.p_create_card(
+p_id => '2e9d19df-310a-49b3-bc3b-1de8489f7226'
+,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
+,p_theme => 'block'
+,p_columns => '3'
+);
+perform region.f_create_region(
+p_id => '95c49c2d-e3b4-478a-a132-5bc65c81d952'
+,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
+,p_id_parent => '08186d77-2ec3-47f5-a1c1-54fdf3ce05ee'
+,p_position => 'body'
+,p_seq => 50
+,p_static_id => 'MENU_SECOND'
+,p_title => 'Компоненты'
+,p_comp_type => 'CARDS'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_id_list => 31
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+call cmp.p_create_card(
+p_id => '95c49c2d-e3b4-478a-a132-5bc65c81d952'
+,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
+,p_theme => 'block'
+,p_columns => '3'
+);
+perform region.f_create_region(
+p_id => 'c461e221-fdd2-4fe3-a78f-84cdc5b08636'
+,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
+,p_id_parent => '08186d77-2ec3-47f5-a1c1-54fdf3ce05ee'
+,p_position => 'body'
+,p_seq => 30
 ,p_static_id => 'REGION_EI49K7W7IC'
 ,p_title => 'Пользователь'
 ,p_toggle => false
@@ -436,27 +360,34 @@ p_id => 'c461e221-fdd2-4fe3-a78f-84cdc5b08636'
 ,p_color_column => 'color'
 );
 perform region.f_create_region(
-p_id => '82285600-6fe5-4017-8925-2ae9f92c0d91'
+p_id => '91463b26-a5db-4464-9b80-56a3714f2e0e'
 ,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
 ,p_id_parent => '08186d77-2ec3-47f5-a1c1-54fdf3ce05ee'
 ,p_position => 'body'
-,p_seq => 10
-,p_static_id => 'REGION_GEN_M9ZHC'
-,p_title => 'Test New region'
+,p_seq => 120
+,p_static_id => 'YRNKZFSL4V'
+,p_title => 'xDAC'
 ,p_toggle => false
-,p_comp_type => 'BUTTONS'
-,p_condition_type => 'ALWAYS'
-,p_col_span => 6
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'SQL_EXPRESSION'
+,p_condition_first => 'roles.f$rls(''5400'',users.f$_usr_id($1)) or
+roles.f$rls(''5500'',users.f$_usr_id($1)) or
+roles.f$rls(''5550'',users.f$_usr_id($1))'
+,p_condition_first_input => '{APP_USER}'
+,p_col_span => 12
 ,p_show_header => true
 ,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
 ,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
 );
 perform region.f_create_region(
 p_id => 'f7461b08-fbc1-4ed5-a4c4-93384c44d377'
 ,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
 ,p_id_parent => '08186d77-2ec3-47f5-a1c1-54fdf3ce05ee'
 ,p_position => 'body'
-,p_seq => 110
+,p_seq => 100
 ,p_static_id => '4IPUGBIIPG'
 ,p_title => 'Безопасность'
 ,p_toggle => false
@@ -482,22 +413,22 @@ p_id => 'f7461b08-fbc1-4ed5-a4c4-93384c44d377'
 ,p_columns => '4'
 );
 perform region.f_create_region(
-p_id => '2e9d19df-310a-49b3-bc3b-1de8489f7226'
+p_id => '8fbe3a46-7340-42c2-a9f1-8d2035bb6656'
 ,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
 ,p_id_parent => '08186d77-2ec3-47f5-a1c1-54fdf3ce05ee'
 ,p_position => 'body'
-,p_seq => 100
-,p_static_id => 'REGION_55GBJC4LBW'
-,p_title => 'Элементы xRAD'
+,p_seq => 110
+,p_static_id => 'MARIE3463G'
+,p_title => 'Иконки'
 ,p_toggle => false
 ,p_comp_type => 'CARDS'
 ,p_condition_type => 'SQL_EXPRESSION'
-,p_condition_first => 'roles.f$rls(''6100'',users.f$_usr_id($1)) or
-roles.f$rls(''6200'',users.f$_usr_id($1)) or
-roles.f$rls(''6300'',users.f$_usr_id($1))'
+,p_condition_first => 'roles.f$rls(''5104'',users.f$_usr_id($1)) or
+roles.f$rls(''5105'',users.f$_usr_id($1)) or
+roles.f$rls(''5106'',users.f$_usr_id($1))'
 ,p_condition_first_input => '{APP_USER}'
 ,p_col_span => 12
-,p_id_list => 37
+,p_id_list => 39
 ,p_show_header => true
 ,p_start_new_row => true
 ,p_settings => '{"border": false, "preset": null, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
@@ -506,10 +437,63 @@ roles.f$rls(''6300'',users.f$_usr_id($1))'
 ,p_store_state => false
 );
 call cmp.p_create_card(
-p_id => '2e9d19df-310a-49b3-bc3b-1de8489f7226'
+p_id => '8fbe3a46-7340-42c2-a9f1-8d2035bb6656'
 ,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
 ,p_theme => 'block'
 ,p_columns => '3'
+);
+perform region.f_create_region(
+p_id => 'af71ee37-7f4a-4b6e-9b12-b7f4ac37570b'
+,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
+,p_id_parent => 'e0f36500-a3be-4222-bb36-dfd1bd4fbd94'
+,p_position => 'body'
+,p_seq => 10
+,p_static_id => 'EQNC4BUQK8'
+,p_title => 'xREPORTS'
+,p_comp_type => 'CARDS'
+,p_condition_type => 'SQL_EXPRESSION'
+,p_condition_first => 'roles.f$rls(''5500'',users.f$_usr_id($1)) or
+roles.f$rls(''5550'',users.f$_usr_id($1))'
+,p_condition_first_input => '{APP_USER}'
+,p_col_span => 12
+,p_id_list => 40
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": false, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+call cmp.p_create_card(
+p_id => 'af71ee37-7f4a-4b6e-9b12-b7f4ac37570b'
+,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
+,p_theme => 'block'
+,p_columns => '3'
+);
+perform region.f_create_region(
+p_id => 'cecd319e-32f7-42ab-a26b-c8a7e705e7c3'
+,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
+,p_id_parent => '08186d77-2ec3-47f5-a1c1-54fdf3ce05ee'
+,p_position => 'body'
+,p_seq => 20
+,p_static_id => 'REGION_RJG4J4P2DF'
+,p_title => 'Не авторизован'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'SQL_EXPRESSION'
+,p_condition_first => '$1::VARCHAR = ''nobody''
+'
+,p_condition_first_input => '{APP_USER}'
+,p_col_span => 12
+,p_source_type => 'TEXT'
+,p_source_text => '<p><b>Вы не авторизованы!</b> Войдите в систему для доступа ко всем страницам приложения!</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": false, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
 );
 perform button.f_create_button(
 p_id => '6a7b6bf4-94f3-4e6b-a581-2e97ffaeb700'
@@ -530,6 +514,7 @@ WHERE $1::TEXT != ''nobody'''
 ,p_button_action => 'REDIRECT'
 ,p_id_source => 10
 ,p_skip_validations => false
+,p_set_loading => false
 );
 perform button.f_create_button(
 p_id => 'd2cea3fc-bb28-466d-a8cf-f69f8a3fb493'
@@ -549,22 +534,8 @@ WHERE $1::TEXT = ''nobody'''
 ,p_location => 'REGION'
 ,p_button_action => 'REDIRECT'
 ,p_id_source => 10
-);
-perform button.f_create_button(
-p_id => 'f768b011-399b-4d51-84c2-7c1a71cf930f'
-,p_id_page => 'f8a4d019-89e4-4ec6-82bc-add1851ffe89'
-,p_id_region => '82285600-6fe5-4017-8925-2ae9f92c0d91'
-,p_sequence => 10
-,p_name => 'BUTTON_K8MKKZULL8'
-,p_static_id => 'BUTTON_H34SA4WTJT'
-,p_alias => 'baton'
-,p_condition_type => 'ALWAYS'
-,p_redirect_url => '/content/333'
-,p_position => 'left-body'
-,p_location => 'REGION'
-,p_button_action => 'REDIRECT'
-,p_id_source => 10
 ,p_skip_validations => false
+,p_set_loading => false
 );
 if exists(select from page.t_folders where id = 1) then
 call page.p_add_page_to_folder(
