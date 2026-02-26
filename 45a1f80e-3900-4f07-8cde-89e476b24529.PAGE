@@ -1,0 +1,1698 @@
+-- XRAD_VERSION: 6.3.4.4.4.4
+-- NAME: 5020. Регионы
+-- ID: 45a1f80e-3900-4f07-8cde-89e476b24529
+-- TYPE: PAGE
+
+do
+$xrad_exp$
+BEGIN
+SET CONSTRAINTS ALL DEFERRED ;
+perform set_config('xrad.export','true',true);
+call page.p_delete_page('45a1f80e-3900-4f07-8cde-89e476b24529');
+perform page.f_create_page(
+p_id => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_page_name => 'Регионы'
+,p_page_num => 5020
+,p_page_mode => 'SIDEBAR'
+,p_inline_css => '.xsquare_logo a {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    text-decoration: none;
+    color: black;
+}'
+,p_is_public => true
+,p_page_protection => false
+);
+perform region.f_create_region(
+p_id => 'c5181c72-cb9a-42b0-8394-c09d30d69eca'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '38ddcb9d-86ab-4581-85f8-ec5f96f3a919'
+,p_position => 'body'
+,p_seq => 6
+,p_static_id => 'REGION_88COMO5EW1'
+,p_title => 'New Region'
+,p_active => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": true, "preset": null, "padding": true, "boxShadow": true, "background": true, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => 'b0d4fc8e-0295-472f-867c-9135f95d0f25'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => 'c630a08f-aa04-4d84-b1fe-7443ee1d2ef1'
+,p_position => 'body'
+,p_seq => 10
+,p_static_id => 'REGION_LTE5P6YJ33'
+,p_title => 'REPORT_TEXT'
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Регион для вывода данных в форме таблиц.</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": false, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '3d842bd5-5c87-4dc9-ab75-61dff145e2bf'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '4ce30b1a-3bb4-43dd-94fd-3db2858c8e8a'
+,p_position => 'body'
+,p_seq => 10
+,p_static_id => 'REGION_UHLAS812VO'
+,p_title => 'CHART_TEXT'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Диаграммы строятся как на основе статичных данных, так и на основе данных бизнес-схемы</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": false, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '566da909-0bac-4ccf-bfb7-a70538ac8369'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '261ddffc-4f6b-4a2b-8661-f20227ab1f8f'
+,p_position => 'body'
+,p_seq => 21
+,p_static_id => 'CARDS'
+,p_title => 'CARDS'
+,p_toggle => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": true, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+);
+perform region.f_create_region(
+p_id => '2c57a305-02da-4e74-aa85-f7d810da2519'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '261ddffc-4f6b-4a2b-8661-f20227ab1f8f'
+,p_position => 'body'
+,p_seq => 18
+,p_static_id => 'PAGE_NAV'
+,p_title => 'PAGE_NAV'
+,p_toggle => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": true, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+);
+perform region.f_create_region(
+p_id => '418f743b-ac0c-4562-bcfc-c8958aeb61fa'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '5100baba-1c40-4327-a452-3f1a6ad5b3c3'
+,p_position => 'body'
+,p_seq => 2
+,p_static_id => 'TREE_SAMPLE'
+,p_title => 'TREE_SAMPLE'
+,p_comp_type => 'TREE'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'SQL'
+,p_source_text => 'SELECT id
+      ,id_fk
+      ,name
+      ,code 
+  FROM dep.f_get_tree_with_scope(users.f$_usr_id($1::varchar))'
+,p_source_input => '{APP_USER}'
+,p_show_header => false
+,p_start_new_row => true
+,p_id_source => 10
+);
+call cmp.p_create_tree(
+p_id => '418f743b-ac0c-4562-bcfc-c8958aeb61fa'
+,p_pkey_col => 'id'
+,p_fkey_col => 'id_fk'
+,p_label_col => 'name'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+);
+perform region.f_create_region(
+p_id => 'ddf8a054-6b6b-416d-9552-d86797e99094'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '261ddffc-4f6b-4a2b-8661-f20227ab1f8f'
+,p_position => 'body'
+,p_seq => 24
+,p_static_id => 'TREE'
+,p_title => 'TREE'
+,p_toggle => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": true, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+);
+perform region.f_create_region(
+p_id => '85b51d48-b82b-4bfe-a395-8a00cb9b5154'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => 'e3b0e290-0175-470c-a0a2-c5e69b666736'
+,p_position => 'body'
+,p_seq => 2
+,p_static_id => 'TABS_SAMPLE'
+,p_title => 'TABS_SAMPLE'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'TABS'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_show_header => false
+,p_start_new_row => true
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '1d2d1c4d-5901-4582-88bb-cbcfd8d4847d'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '261ddffc-4f6b-4a2b-8661-f20227ab1f8f'
+,p_position => 'body'
+,p_seq => 41
+,p_static_id => 'TABS'
+,p_title => 'TABS'
+,p_toggle => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": true, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+);
+perform region.f_create_region(
+p_id => '73edf8e1-dc47-4147-b6c2-fcaea26a1f36'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '261ddffc-4f6b-4a2b-8661-f20227ab1f8f'
+,p_position => 'body'
+,p_seq => 66
+,p_static_id => 'KQW0ZO48DI'
+,p_title => 'DATAGRID'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": true, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => 'c630a08f-aa04-4d84-b1fe-7443ee1d2ef1'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '261ddffc-4f6b-4a2b-8661-f20227ab1f8f'
+,p_position => 'body'
+,p_seq => 15
+,p_static_id => 'REGION_4XWBCN9GSR'
+,p_title => 'REPORT'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": true, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => 'b5ecd8ec-e6c4-4e4b-aaa7-99244044ec61'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '73edf8e1-dc47-4147-b6c2-fcaea26a1f36'
+,p_position => 'body'
+,p_seq => 12
+,p_static_id => 'FKR9F7G1RE'
+,p_title => 'DATAGRID_TEXT'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Данный тип регионов служит для манипуляций с данными из БД.</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '4ce30b1a-3bb4-43dd-94fd-3db2858c8e8a'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '261ddffc-4f6b-4a2b-8661-f20227ab1f8f'
+,p_position => 'body'
+,p_seq => 20
+,p_static_id => 'REGION_PU25Y1XG18'
+,p_title => 'CHART'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": true, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '77804c98-66ca-4e39-b168-da821fe45d1d'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '261ddffc-4f6b-4a2b-8661-f20227ab1f8f'
+,p_position => 'body'
+,p_seq => 76
+,p_static_id => 'FFD7C07HT1'
+,p_title => 'TILES'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": true, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '670f4a2f-7106-4a74-a41c-7ef35e281831'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '261ddffc-4f6b-4a2b-8661-f20227ab1f8f'
+,p_position => 'body'
+,p_seq => 46
+,p_static_id => 'WIZARD'
+,p_title => 'WIZARD'
+,p_toggle => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": true, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+);
+perform region.f_create_region(
+p_id => 'e02494f1-0974-4f4c-873f-4bad94e023cc'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '261ddffc-4f6b-4a2b-8661-f20227ab1f8f'
+,p_position => 'body'
+,p_seq => 9
+,p_static_id => 'HTML_TEXT'
+,p_title => 'HTML_TEXT'
+,p_toggle => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": true, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+);
+perform region.f_create_region(
+p_id => 'cbb933c9-99e9-4b7e-ad14-f3efd929fb42'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '261ddffc-4f6b-4a2b-8661-f20227ab1f8f'
+,p_position => 'body'
+,p_seq => 27
+,p_static_id => 'CHAT'
+,p_title => 'CHAT'
+,p_toggle => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": true, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+);
+perform region.f_create_region(
+p_id => 'e3b0e290-0175-470c-a0a2-c5e69b666736'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '1d2d1c4d-5901-4582-88bb-cbcfd8d4847d'
+,p_position => 'body'
+,p_seq => 42
+,p_static_id => 'TABS_TEXT'
+,p_title => 'TABS_TEXT'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Данный тип регионов служит для группировки дочерних регионов во вкладки.</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '1ee0c8ec-bc32-4c24-abe8-04493e73730d'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '997e25b5-11bb-4aeb-8b82-62ef17888f49'
+,p_position => 'body'
+,p_seq => 48
+,p_static_id => 'WIZARD_SAMPLE'
+,p_title => 'WIZARD_SAMPLE'
+,p_comp_type => 'WIZARD'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'LIST'
+,p_id_list => 17
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": true, "padding": true, "boxShadow": true, "background": true, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+);
+call cmp.p_create_wizard(
+p_id => '1ee0c8ec-bc32-4c24-abe8-04493e73730d'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_clickable => true
+,p_label_display => 'all'
+,p_orientation => 'horizontal'
+);
+perform region.f_create_region(
+p_id => '261ddffc-4f6b-4a2b-8661-f20227ab1f8f'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_position => 'body'
+,p_seq => 2
+,p_static_id => 'CONTAINER'
+,p_title => 'CONTAINER'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": false, "boxShadow": false, "background": false, "containerWidth": 1280, "footerSeparated": false, "headerSeparated": false, "containerCentered": true}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '94815d05-4cca-4560-a1c7-7a34df113e64'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => 'aa66b056-2b8b-444d-bef4-74823c8f6b75'
+,p_position => 'body'
+,p_seq => 11
+,p_static_id => 'CARDS_SAMPLE'
+,p_title => 'CARDS_SAMPLE'
+,p_comp_type => 'CARDS'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'LIST'
+,p_id_list => 30
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+);
+call cmp.p_create_card(
+p_id => '94815d05-4cca-4560-a1c7-7a34df113e64'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_theme => 'featured'
+,p_columns => '4'
+);
+perform region.f_create_region(
+p_id => '997e25b5-11bb-4aeb-8b82-62ef17888f49'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '670f4a2f-7106-4a74-a41c-7ef35e281831'
+,p_position => 'body'
+,p_seq => 47
+,p_static_id => 'WIZARD_TEXT'
+,p_title => 'WIZARD_TEXT'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Навигация типа "Визард".</p>
+<p>Пример можно увидеть, кликнув по страницам примеров на визарде справа.</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": false, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '7292eede-fb73-455f-9392-7a0e6c1cb29f'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '261ddffc-4f6b-4a2b-8661-f20227ab1f8f'
+,p_position => 'body'
+,p_seq => 6
+,p_static_id => 'FORM'
+,p_title => 'FORM'
+,p_toggle => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": true, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+);
+perform region.f_create_region(
+p_id => '6138da4e-d231-4cbe-8285-26673d803c1b'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '261ddffc-4f6b-4a2b-8661-f20227ab1f8f'
+,p_position => 'body'
+,p_seq => 56
+,p_static_id => 'CALENDAR'
+,p_title => 'CALENDAR'
+,p_toggle => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": true, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+);
+perform region.f_create_region(
+p_id => '570c4d7c-f1e1-4e95-8c65-f419cefb69af'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => 'cbb933c9-99e9-4b7e-ad14-f3efd929fb42'
+,p_position => 'body'
+,p_seq => 28
+,p_static_id => 'CHAT_TEXT'
+,p_title => 'CHAT_TEXT'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Данный тип регионов служит для вывода чата.</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '9ef053a8-37fb-4ba9-b86b-3a642ce4c237'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '2c57a305-02da-4e74-aa85-f7d810da2519'
+,p_position => 'body'
+,p_seq => 19
+,p_static_id => 'PAGE_NAV_TEXT'
+,p_title => 'PAGE_NAV_TEXT'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Навигационная панель в виде списка.</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '5636756b-3287-4c63-9423-9107623b9858'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => 'fbd26426-40e7-4b39-bb61-377451c805ac'
+,p_position => 'body'
+,p_seq => 14
+,p_static_id => 'BUTTONS_SAMPLE'
+,p_title => 'BUTTONS_SAMPLE'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'BUTTONS'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": true, "preset": null, "padding": true, "boxShadow": true, "background": true, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => 'aa66b056-2b8b-444d-bef4-74823c8f6b75'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '566da909-0bac-4ccf-bfb7-a70538ac8369'
+,p_position => 'body'
+,p_seq => 22
+,p_static_id => 'CARDS_TEXT'
+,p_title => 'CARDS_TEXT'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Навигационная панель в виде карточек.</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '5100baba-1c40-4327-a452-3f1a6ad5b3c3'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => 'ddf8a054-6b6b-416d-9552-d86797e99094'
+,p_position => 'body'
+,p_seq => 25
+,p_static_id => 'TREE_TEXT'
+,p_title => 'TREE_TEXT'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Регион для вывода древовидной структуры.</p>
+<p>В качестве источника данных используется рекурсивный запрос.</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '2e770602-f06c-4801-a69b-42461d41e508'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => 'c5181c72-cb9a-42b0-8394-c09d30d69eca'
+,p_position => 'body'
+,p_seq => 5
+,p_static_id => 'BREADCRUMBS_SAMPLE'
+,p_title => 'Пример'
+,p_comp_type => 'BREADCRUMBS'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 7
+,p_id_list => 9
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+);
+perform region.f_create_region(
+p_id => '2c54f4c1-75c3-4247-84ac-92188aaa0061'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '94dd44ff-a0ca-4ec6-b9cc-970d16aaf64d'
+,p_position => 'body'
+,p_seq => 8
+,p_static_id => 'FORM_SAMPLE'
+,p_title => 'FORM_SAMPLE'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'FORM'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": true, "preset": null, "padding": true, "boxShadow": true, "background": true, "containerWidth": 300, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '405f8445-9bf8-464c-a8d0-4f69a72057f1'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '261ddffc-4f6b-4a2b-8661-f20227ab1f8f'
+,p_position => 'body'
+,p_seq => 36
+,p_static_id => 'WRAPPER'
+,p_title => 'WRAPPER'
+,p_toggle => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": true, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+);
+perform region.f_create_region(
+p_id => '049a4df1-b4d0-4784-a40e-4323204550e0'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '6138da4e-d231-4cbe-8285-26673d803c1b'
+,p_position => 'body'
+,p_seq => 10
+,p_static_id => 'CALENDAR_TEXT'
+,p_title => 'CALENDAR_TEXT'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Данный тип регионов служит для работы с календарём.</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '1aa63bf8-a6ee-43dd-abd9-e4ecf574cfae'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '71979567-5ad8-49c5-b1ad-c426ebba9758'
+,p_position => 'body'
+,p_seq => 39
+,p_static_id => 'WRAPPER_SAMPLE1'
+,p_title => 'WRAPPER_SAMPLE1'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 6
+,p_source_type => 'TEXT'
+,p_source_text => '<span class="dripicons dripicons-browser" align="center"></span>
+<p>Вложенный регион</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => 'f5459d76-c1b0-434c-a06f-51cca7901f5b'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '71979567-5ad8-49c5-b1ad-c426ebba9758'
+,p_position => 'body'
+,p_seq => 40
+,p_static_id => 'WRAPPER_SAMPLE2'
+,p_title => 'WRAPPER_SAMPLE2'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 6
+,p_source_type => 'TEXT'
+,p_source_text => '<span class="dripicons dripicons-browser" align="center"></span>
+<p>Вложенный регион</p>'
+,p_show_header => false
+,p_start_new_row => false
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => 'e14901d1-e364-454a-a556-095f6d135988'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '77804c98-66ca-4e39-b168-da821fe45d1d'
+,p_position => 'body'
+,p_seq => 51
+,p_static_id => '8RHTK0EQHE'
+,p_title => 'TILES_TEXT'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Данный тип регионов служит для отображения статистической информации.</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '94dd44ff-a0ca-4ec6-b9cc-970d16aaf64d'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '7292eede-fb73-455f-9392-7a0e6c1cb29f'
+,p_position => 'body'
+,p_seq => 7
+,p_static_id => 'FORM_TEXT'
+,p_title => 'FORM_TEXT'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Данный тип регионов служит для расположения основных элементов ввода.</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '1ca17ef8-19ae-43b8-96a8-7d7f7dbb21e2'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => 'e02494f1-0974-4f4c-873f-4bad94e023cc'
+,p_position => 'body'
+,p_seq => 10
+,p_static_id => 'HTML_TEXT_DESC'
+,p_title => 'HTML_TEXT_DESC'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Регион содержащий форматированный html-текст.</p>
+<p>Используется для вывода текстовой информации, картинок и пр.</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '38ddcb9d-86ab-4581-85f8-ec5f96f3a919'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => 'a6344663-64cb-4d7d-82a7-a0610f1bc963'
+,p_position => 'body'
+,p_seq => 4
+,p_static_id => 'BREADCRUMBS_TEXT'
+,p_title => 'BREADCRUMBS_TEXT'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Такой регион располагается на большинстве страниц в верхнем слоте.</p>
+<p>Обычно в источнике данных указывается список, в соответствии с которым отражается путь, а заголовок текущей страницы.</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": true, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => 'e05a0875-c4df-4756-84e0-4b5a4026f266'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '405f8445-9bf8-464c-a8d0-4f69a72057f1'
+,p_position => 'body'
+,p_seq => 37
+,p_static_id => 'WRAPPER_TEXT'
+,p_title => 'WRAPPER_TEXT'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Данный тип регионов служит контейнером для размещения дочерних регионов.</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '71979567-5ad8-49c5-b1ad-c426ebba9758'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => 'e05a0875-c4df-4756-84e0-4b5a4026f266'
+,p_position => 'body'
+,p_seq => 38
+,p_static_id => 'WRAPPER_SAMPLE'
+,p_title => 'WRAPPER_SAMPLE'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '9be51cd9-d3bc-45e9-843d-9f1d80407432'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '1ca17ef8-19ae-43b8-96a8-7d7f7dbb21e2'
+,p_position => 'body'
+,p_seq => 11
+,p_static_id => 'HTML_TEXT_SAMPLE'
+,p_title => 'Пример'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<div class="xsquare_logo"><a href="https://xsquare.ru/"><img src="https://rosa.ru/wp-content/uploads/2023/08/logo_sq_xsuare_500.png" height="75px" width="75px"/><h3>xsquare.ru</h3></a></div>'
+,p_id_list => 9
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": true, "preset": null, "padding": true, "boxShadow": true, "background": true, "containerWidth": 300, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '5dac446a-37b1-4e69-92d8-424a03dd947e'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '85b51d48-b82b-4bfe-a395-8a00cb9b5154'
+,p_position => 'body'
+,p_seq => 44
+,p_static_id => 'TABS_SAMPLE1'
+,p_title => 'Вкладка 1'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_source_type => 'TEXT'
+,p_source_text => '<span class="dripicons dripicons-browser" align="center"></span>
+<p>Вложенный регион 1</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": true, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => 'ffd16bda-2f93-4b8d-9eca-d351b2d3f474'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '85b51d48-b82b-4bfe-a395-8a00cb9b5154'
+,p_position => 'body'
+,p_seq => 45
+,p_static_id => 'TABS_SAMPLE2'
+,p_title => 'Вкладка 2'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_source_type => 'TEXT'
+,p_source_text => '<span class="dripicons dripicons-browser" align="center"></span>
+<p>Вложенный регион 2</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": true, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => 'a09cb3cb-60c0-43ba-9a2c-716d70bbdab1'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_position => 'top'
+,p_seq => 1
+,p_static_id => 'BREADCRUMB'
+,p_title => 'BREADCRUMB'
+,p_comp_type => 'BREADCRUMBS'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_id_list => 9
+,p_class => 'region-slot-bordered-bottom'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+);
+perform region.f_create_region(
+p_id => 'f2ef15e4-db9e-49b8-82c4-faaaf873016b'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '9ef053a8-37fb-4ba9-b86b-3a642ce4c237'
+,p_position => 'body'
+,p_seq => 20
+,p_static_id => 'PAGE_NAV_SAMPLE'
+,p_title => 'PAGE_NAV_SAMPLE'
+,p_comp_type => 'PAGE_NAV'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'LIST'
+,p_id_list => 3
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": true, "padding": true, "boxShadow": true, "background": true, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+);
+perform region.f_create_region(
+p_id => '51b973d0-ed89-4c0d-b15e-58c1e21649b2'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '570c4d7c-f1e1-4e95-8c65-f419cefb69af'
+,p_position => 'body'
+,p_seq => 2
+,p_static_id => 'CHAT_SAMPLE'
+,p_title => 'CHAT_SAMPLE'
+,p_comp_type => 'CHAT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'SQL'
+,p_source_text => 'SELECT ''Текст сообщения'' comment_text
+	  ,INITCAP(TRIM(CONCAT(ul.last_name,'' '',ul.first_name)))||'' (''||ul.username||'')'' user_name
+      ,CASE 
+         WHEN c.id_user = 0 THEN ''right''
+         ELSE ''left''
+       END align
+      ,TO_CHAR(current_timestamp,''DD.MM.YYYY HH24:MI:SS'') comment_date
+      ,SUBSTR(ul.last_name,1,1)||SUBSTR(ul.first_name,1,1) user_icon
+      ,CASE 
+         WHEN c.id_user =0 THEN NULL
+         ELSE ''bg-info text-white''
+       END icon_modifier	               
+  FROM users.t_user_list ul
+      --,cur_user c 
+	  , (SELECT users.f$_usr_id($1::varchar) id_user
+	  union SELECT users.f$_usr_id(''ADMIN''::varchar) id_user) c
+ WHERE ul.id = c.id_user'
+,p_source_input => '{APP_USER}'
+,p_show_header => false
+,p_start_new_row => true
+,p_id_source => 10
+);
+call cmp.p_create_chat(
+p_id => '51b973d0-ed89-4c0d-b15e-58c1e21649b2'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_height => '600px'
+,p_scroll_bottom => false
+);
+perform region.f_create_region(
+p_id => 'bd9794c7-a6fd-43e7-a9b4-baed939f9178'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => 'b0d4fc8e-0295-472f-867c-9135f95d0f25'
+,p_position => 'body'
+,p_seq => 10
+,p_static_id => 'REGION_MHIYVDD393'
+,p_title => 'REPORT_SAMPLE'
+,p_comp_type => 'REPORT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_source_type => 'SQL'
+,p_source_text => 'SELECT 1 id, ''Значение 1'' tab2, ''Значение 2'' tab3
+UNION
+SELECT 2, ''Значение 3'', ''Значение 4'''
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": true, "preset": null, "padding": false, "boxShadow": true, "background": true, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+);
+call cmp.p_create_report(
+p_id => 'bd9794c7-a6fd-43e7-a9b4-baed939f9178'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_enable_search => true
+,p_enable_heading => true
+,p_enable_pagination => true
+,p_row_limit => 15
+,p_appearance => 'STANDART'
+,p_enable_actions => true
+,p_stripes => true
+,p_hover => true
+,p_cell_padding => true
+,p_row_border => true
+,p_head_wrap => true
+,p_cell_wrap => true
+,p_enable_download => false
+);
+call cmp.p_create_report_column(
+p_id => '0074c738-0476-4788-8153-e2b3d5129986'
+,p_id_region => 'bd9794c7-a6fd-43e7-a9b4-baed939f9178'
+,p_query_column_id => 1
+,p_column_alias => 'id'
+,p_column_display_seq => 10
+,p_column_type => 'TEXT'
+,p_sortable => true
+,p_searchable => true
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_generic => false
+,p_data_type => 'NUMBER'
+);
+call cmp.p_create_report_column(
+p_id => 'e3a0c741-1d61-4021-bb88-93ba5042ef9e'
+,p_id_region => 'bd9794c7-a6fd-43e7-a9b4-baed939f9178'
+,p_query_column_id => 2
+,p_column_alias => 'tab2'
+,p_column_display_seq => 20
+,p_column_type => 'TEXT'
+,p_sortable => true
+,p_searchable => true
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+call cmp.p_create_report_column(
+p_id => '0b7771b5-9469-4ad2-8d0f-fb30416b9b12'
+,p_id_region => 'bd9794c7-a6fd-43e7-a9b4-baed939f9178'
+,p_query_column_id => 3
+,p_column_alias => 'tab3'
+,p_column_display_seq => 30
+,p_column_type => 'TEXT'
+,p_sortable => true
+,p_searchable => true
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+perform region.f_create_region(
+p_id => '60884712-b3eb-411c-b63a-2f2a4059c490'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '3d842bd5-5c87-4dc9-ab75-61dff145e2bf'
+,p_position => 'body'
+,p_seq => 10
+,p_static_id => 'REGION_8YCT4O6LI5'
+,p_title => 'CHART_SAMPLE'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'CHART'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_source_type => 'SQL'
+,p_source_text => 'select ''Параметры'' as cat_name, count(*)::numeric cnt from pref.t_parameters p
+ union 
+ select ''Пользователи'', count(*)::numeric from users.t_user_list ul
+ union 
+ select ''Отделения'', count(*)::numeric from dep.t_departments d'
+,p_show_header => false
+,p_start_new_row => true
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+call cmp.p_create_chart(
+p_id => '60884712-b3eb-411c-b63a-2f2a4059c490'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_chart_type => 'BAR'
+,p_category_column => 'cat_name'
+,p_dynamic_load => false
+,p_height => 150
+);
+call cmp.p_create_chart_series(
+p_id_series => 'ef67361c-1b44-45f1-a1ea-70524b1030a3'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_region => '60884712-b3eb-411c-b63a-2f2a4059c490'
+,p_name => 'Количество'
+,p_seq => 10
+,p_value_column => 'cnt'
+,p_condition_type => 'ALWAYS'
+);
+perform region.f_create_region(
+p_id => '720fe225-ca3d-4555-99bc-a381269d39ea'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '049a4df1-b4d0-4784-a40e-4323204550e0'
+,p_position => 'body'
+,p_seq => 11
+,p_static_id => 'CALENDAR_SAMPLE'
+,p_title => 'CALENDAR_SAMPLE'
+,p_comp_type => 'CALENDAR'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'SQL'
+,p_source_text => 'select * from events.t_calendar '
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": true, "padding": true, "boxShadow": true, "background": true, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+);
+call cmp.p_create_calendar(
+p_id => '720fe225-ca3d-4555-99bc-a381269d39ea'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_display_column => 'title'
+,p_start_column => 'start_ev'
+,p_end_column => 'end_ev'
+,p_height => 200
+,p_views => '{multiMonthYear,dayGridMonth,timeGridWeek,timeGridDay,listWeek}'
+,p_show_time => true
+,p_drag_drop => false
+,p_show_tooltip => true
+,p_view_link => '/content/5051/?P5051_ID=#id#'
+,p_css_column => 'color_class'
+);
+perform region.f_create_region(
+p_id => '04fef0b1-76c1-4f2e-9cb3-70f6e6d5500f'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => 'e14901d1-e364-454a-a556-095f6d135988'
+,p_position => 'body'
+,p_seq => 10
+,p_static_id => 'REGION_5JDDJDCP1C'
+,p_title => 'TILES_SAMPLE'
+,p_active => false
+,p_comp_type => 'TILES'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_source_type => 'SQL'
+,p_source_text => 'SELECT ''328'' title, ''Активных пользователей'' text, ''#41DE28'' color, ''<span class="uil uil-angle-up" style="color:#41DE28">120 %</span>'' descr, ''mdi mdi-account-multiple-outline'' icon
+UNION ALL
+SELECT ''42000.77'', ''Прибыль'', ''#2C7ABB'', ''За месяц'', ''uil uil-bill''
+UNION ALL
+SELECT ''jsAPI'', ''и Dynamic Actions'', ''#F5D501'', ''<a href="/#/content/5200" class="btn btn-xs btn btn-success">Перейти</a>'', ''mdi mdi-language-javascript'''
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": false, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+call cmp.p_create_tiles(
+p_id => '04fef0b1-76c1-4f2e-9cb3-70f6e6d5500f'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_theme => 'CLASSIC'
+,p_columns => '3'
+,p_view => 'GRID'
+,p_align => 'center'
+,p_icon_contrast => false
+,p_title_column => 'title'
+,p_text_column => 'text'
+,p_desc_column => 'descr'
+,p_icon_column => 'icon'
+,p_color_column => 'color'
+);
+perform region.f_create_region(
+p_id => '18398473-dba6-4e25-b61a-48a0fc4f3fca'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => 'b5ecd8ec-e6c4-4e4b-aaa7-99244044ec61'
+,p_position => 'body'
+,p_seq => 10
+,p_static_id => 'REGION_SKQ8RSC2Z2'
+,p_title => 'DATAGRID_SAMPLE'
+,p_comp_type => 'DATA_GRID'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_source_type => 'SQL'
+,p_source_text => 'SELECT id, last_name, first_name, date_of_birth FROM cli.t_clients;'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": false, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+);
+call dg.p_create_data_grid(
+p_id => '18398473-dba6-4e25-b61a-48a0fc4f3fca'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_toolbar_buttons => '{SEARCH_FIELD,ACTION_MENU,RESET,SEARCH_COLUMNS}'
+,p_show_null_values => '-'
+,p_editable => false
+,p_lazy_loading => false
+,p_fixed_row_height => true
+,p_select_first_row => true
+,p_show_toolbar => true
+,p_enable_download => false
+);
+call dg.p_create_dg_column(
+p_id => '84d8bc25-dda3-47e4-bf31-71e502fbba77'
+,p_id_region => '18398473-dba6-4e25-b61a-48a0fc4f3fca'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_column_name => 'menu'
+,p_column_display_seq => 1
+,p_column_type => 'ROW_ACTION'
+,p_sort_enabled => true
+,p_hide_enabled => true
+,p_align => 'left'
+,p_query_only => false
+,p_primary_key => false
+,p_condition_type => 'ALWAYS'
+,p_heading_align => 'left'
+,p_read_only_type => 'NEVER'
+,p_required => false
+);
+call dg.p_create_dg_column(
+p_id => 'e2dd24a2-47bf-427e-b14f-07583cef6ee6'
+,p_id_region => '18398473-dba6-4e25-b61a-48a0fc4f3fca'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_column_name => 'id'
+,p_column_display_seq => 50
+,p_column_type => 'HIDDEN'
+,p_sort_enabled => true
+,p_hide_enabled => true
+,p_align => 'left'
+,p_source_column => 'id'
+,p_data_type => 'NUMBER'
+,p_query_only => false
+,p_primary_key => true
+,p_condition_type => 'ALWAYS'
+,p_heading_align => 'left'
+,p_read_only_type => 'NEVER'
+,p_required => false
+);
+call dg.p_create_dg_column(
+p_id => 'd37e6212-9e67-4e12-ae16-6121f26bebc8'
+,p_id_region => '18398473-dba6-4e25-b61a-48a0fc4f3fca'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_column_name => 'last_name'
+,p_column_display_seq => 10
+,p_column_heading => 'Фамилия'
+,p_column_type => 'TEXT'
+,p_sort_enabled => true
+,p_hide_enabled => true
+,p_align => 'left'
+,p_source_column => 'last_name'
+,p_data_type => 'STRING'
+,p_query_only => false
+,p_primary_key => false
+,p_condition_type => 'ALWAYS'
+,p_heading_align => 'left'
+,p_read_only_type => 'NEVER'
+,p_required => false
+);
+call dg.p_create_dg_column(
+p_id => '8686e6da-5141-432f-aa7c-9675f715abbe'
+,p_id_region => '18398473-dba6-4e25-b61a-48a0fc4f3fca'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_column_name => 'first_name'
+,p_column_display_seq => 20
+,p_column_heading => 'Имя'
+,p_column_type => 'TEXT'
+,p_sort_enabled => true
+,p_hide_enabled => true
+,p_align => 'left'
+,p_source_column => 'first_name'
+,p_data_type => 'STRING'
+,p_query_only => false
+,p_primary_key => false
+,p_condition_type => 'ALWAYS'
+,p_heading_align => 'left'
+,p_read_only_type => 'NEVER'
+,p_required => false
+);
+call dg.p_create_dg_column(
+p_id => '1cf378af-60b4-4021-ab2a-fcc5dac89cf8'
+,p_id_region => '18398473-dba6-4e25-b61a-48a0fc4f3fca'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_column_name => 'date_of_birth'
+,p_column_display_seq => 40
+,p_column_heading => 'Дата рождения'
+,p_column_type => 'DATE_FIELD'
+,p_sort_enabled => true
+,p_hide_enabled => true
+,p_align => 'left'
+,p_format_mask => 'DD.MM.YYYY'
+,p_source_column => 'date_of_birth'
+,p_data_type => 'DATE'
+,p_query_only => false
+,p_primary_key => false
+,p_condition_type => 'ALWAYS'
+,p_heading_align => 'left'
+,p_read_only_type => 'NEVER'
+,p_required => false
+);
+perform region.f_create_region(
+p_id => 'a6344663-64cb-4d7d-82a7-a0610f1bc963'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '261ddffc-4f6b-4a2b-8661-f20227ab1f8f'
+,p_position => 'body'
+,p_seq => 3
+,p_static_id => 'BREADCRUMBS'
+,p_title => 'BREADCRUMBS'
+,p_toggle => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
+,p_id_source => 10
+);
+perform region.f_create_region(
+p_id => 'fbd26426-40e7-4b39-bb61-377451c805ac'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '6c2d01b9-d5f4-41d8-8dde-c57c0be2690e'
+,p_position => 'body'
+,p_seq => 13
+,p_static_id => 'BUTTONS_TEXT'
+,p_title => 'BUTTONS_TEXT'
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Данный тип регионов служит для размещения кнопок.</p>
+<p>Используется чаще всего в футере модала.</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+);
+perform region.f_create_region(
+p_id => '6c2d01b9-d5f4-41d8-8dde-c57c0be2690e'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_parent => '261ddffc-4f6b-4a2b-8661-f20227ab1f8f'
+,p_position => 'body'
+,p_seq => 12
+,p_static_id => 'BUTTONS'
+,p_title => 'BUTTONS'
+,p_toggle => true
+,p_active => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": true, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": true, "containerCentered": false}'
+,p_id_source => 10
+,p_store_state => false
+);
+call cmp.p_insert_saved_report(
+p_id => '4edb8bee-1525-4e56-b612-73bffde547b1'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_region => 'bd9794c7-a6fd-43e7-a9b4-baed939f9178'
+,p_app_user => 'XRAD_DEFAULT'
+,p_report_seq => 10
+,p_is_private => false
+,p_is_default => true
+,p_report_columns => '{id,tab2,tab3}'
+);
+call dg.p_create_report(
+p_id => '8c2b70a0-1b28-4f54-ad4b-ea171c4f677d'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_region => '18398473-dba6-4e25-b61a-48a0fc4f3fca'
+,p_report_type => 'PRIMARY'
+,p_version => 1
+,p_show_row_numbers => true
+);
+call dg.p_create_report_column(
+p_id => '7bbe4d75-8f8a-4a85-94c5-56b4d2ca89ac'
+,p_id_report => '8c2b70a0-1b28-4f54-ad4b-ea171c4f677d'
+,p_id_column => 'd37e6212-9e67-4e12-ae16-6121f26bebc8'
+,p_display_seq => 1
+,p_visible => true
+,p_frozen => false
+);
+call dg.p_create_report_column(
+p_id => 'ea99a297-ec8b-439a-8c2b-1e407d30a044'
+,p_id_report => '8c2b70a0-1b28-4f54-ad4b-ea171c4f677d'
+,p_id_column => '8686e6da-5141-432f-aa7c-9675f715abbe'
+,p_display_seq => 2
+,p_visible => true
+,p_frozen => false
+);
+call dg.p_create_report_column(
+p_id => '99f5f0c2-6aab-4b09-b619-82355e8cbd7a'
+,p_id_report => '8c2b70a0-1b28-4f54-ad4b-ea171c4f677d'
+,p_id_column => '1cf378af-60b4-4021-ab2a-fcc5dac89cf8'
+,p_display_seq => 4
+,p_visible => true
+,p_frozen => false
+);
+call dg.p_create_report_column(
+p_id => 'b23b3f79-fde9-430a-a63d-630570744e58'
+,p_id_report => '8c2b70a0-1b28-4f54-ad4b-ea171c4f677d'
+,p_id_column => 'e2dd24a2-47bf-427e-b14f-07583cef6ee6'
+,p_display_seq => 5
+,p_visible => true
+,p_frozen => false
+);
+call dg.p_create_report_column(
+p_id => '80fa0a16-6900-4b60-bad0-69277cbf7874'
+,p_id_report => '8c2b70a0-1b28-4f54-ad4b-ea171c4f677d'
+,p_id_column => '84d8bc25-dda3-47e4-bf31-71e502fbba77'
+,p_display_seq => 0
+,p_visible => true
+,p_frozen => false
+);
+perform item.f_create_page_item(
+p_id => 'e7e71e79-7f33-43ed-b25a-49653c00eaec'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_region => '2c54f4c1-75c3-4247-84ac-92188aaa0061'
+,p_name => 'P5020_INPUT1'
+,p_type => 'TEXT'
+,p_label => 'Логин'
+,p_required => false
+,p_is_temp => false
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_seq => 1
+,p_start_new_row => true
+,p_read_only_type => 'NEVER'
+,p_id_source => 10
+,p_protection_level => 'N'
+);
+perform item.f_create_page_item(
+p_id => '70fd12a3-769f-4b2b-9e0b-fa0805c51cbb'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_region => '2c54f4c1-75c3-4247-84ac-92188aaa0061'
+,p_name => 'P5020_INPUT2'
+,p_type => 'PASSWORD'
+,p_label => 'Пароль'
+,p_required => false
+,p_is_temp => false
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_seq => 2
+,p_start_new_row => true
+,p_read_only_type => 'NEVER'
+,p_id_source => 10
+,p_protection_level => 'N'
+);
+perform button.f_create_button(
+p_id => '77bb6983-568e-4bbf-8117-444fc2dc76c9'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_region => 'ddf8a054-6b6b-416d-9552-d86797e99094'
+,p_sequence => 26
+,p_name => 'TO_TREE'
+,p_static_id => 'TO_TREE'
+,p_alias => 'Подробнее'
+,p_condition_type => 'ALWAYS'
+,p_redirect_url => '/content/5027'
+,p_position => 'top-right'
+,p_class => 'btn-light btn-sm'
+,p_location => 'REGION'
+,p_button_action => 'REDIRECT'
+,p_id_source => 10
+,p_skip_validations => false
+);
+perform button.f_create_button(
+p_id => 'f29b4ad3-7e23-4465-bad9-9241b0e1fd8a'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_region => 'cbb933c9-99e9-4b7e-ad14-f3efd929fb42'
+,p_sequence => 29
+,p_name => 'TO_CHAT'
+,p_static_id => 'TO_CHAT'
+,p_alias => 'Подробнее'
+,p_condition_type => 'ALWAYS'
+,p_redirect_url => '/content/5028'
+,p_position => 'top-right'
+,p_class => 'btn-light btn-sm'
+,p_location => 'REGION'
+,p_button_action => 'REDIRECT'
+,p_id_source => 10
+,p_skip_validations => false
+);
+perform button.f_create_button(
+p_id => '1d1d2fc7-4454-464f-a5a2-3eb1a3140768'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_region => '6138da4e-d231-4cbe-8285-26673d803c1b'
+,p_sequence => 11
+,p_name => 'TO_CALENDAR'
+,p_static_id => 'TO_CALENDAR'
+,p_alias => 'Подробнее'
+,p_condition_type => 'ALWAYS'
+,p_redirect_url => '/content/5050?clear=5050'
+,p_position => 'top-right'
+,p_class => 'btn-light btn-sm'
+,p_location => 'REGION'
+,p_button_action => 'REDIRECT'
+,p_id_source => 10
+,p_skip_validations => false
+);
+perform button.f_create_button(
+p_id => 'a09a2d0b-85d3-46c4-9bc4-2062b309b9e9'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_region => '5636756b-3287-4c63-9423-9107623b9858'
+,p_sequence => 1
+,p_name => 'CANCEL'
+,p_static_id => 'CANCEL'
+,p_alias => 'Отмена'
+,p_condition_type => 'ALWAYS'
+,p_position => 'bottom-left'
+,p_class => 'btn-danger'
+,p_location => 'REGION'
+,p_button_action => 'SUBMIT'
+,p_id_source => 10
+,p_skip_validations => false
+);
+perform button.f_create_button(
+p_id => '9e025fbe-3fa6-4837-b071-5a2dcd0be9ec'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_region => '5636756b-3287-4c63-9423-9107623b9858'
+,p_sequence => 2
+,p_name => 'PUSH'
+,p_static_id => 'PUSH'
+,p_alias => 'Нажать'
+,p_condition_type => 'ALWAYS'
+,p_position => 'bottom-right'
+,p_class => 'btn-secondary'
+,p_location => 'REGION'
+,p_button_action => 'SUBMIT'
+,p_id_source => 10
+,p_skip_validations => false
+);
+perform button.f_create_button(
+p_id => '570ac55f-87fd-4d99-ab20-4bab18df12f3'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_region => '1d2d1c4d-5901-4582-88bb-cbcfd8d4847d'
+,p_sequence => 43
+,p_name => 'TO_TABS'
+,p_static_id => 'TO_TABS'
+,p_alias => 'Подробнее'
+,p_condition_type => 'ALWAYS'
+,p_redirect_url => '/content/5023'
+,p_position => 'top-right'
+,p_class => 'btn-light btn-sm'
+,p_location => 'REGION'
+,p_button_action => 'REDIRECT'
+,p_id_source => 10
+,p_skip_validations => false
+);
+perform button.f_create_button(
+p_id => 'd934f7d1-782e-4482-a82e-ae9ddd781cb0'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_region => '5636756b-3287-4c63-9423-9107623b9858'
+,p_sequence => 3
+,p_name => 'SAVE'
+,p_static_id => 'SAVE'
+,p_alias => 'Сохранить'
+,p_condition_type => 'ALWAYS'
+,p_position => 'bottom-right'
+,p_class => 'btn-primary'
+,p_location => 'REGION'
+,p_button_action => 'SUBMIT'
+,p_id_source => 10
+,p_skip_validations => false
+);
+perform button.f_create_button(
+p_id => 'b6b99e60-5c88-4973-8274-c6b10a54c7b4'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_region => 'c630a08f-aa04-4d84-b1fe-7443ee1d2ef1'
+,p_sequence => 11
+,p_name => 'TO_CALENDAR_MQKXO'
+,p_static_id => '322RBZMTZD'
+,p_alias => 'Подробнее'
+,p_condition_type => 'ALWAYS'
+,p_redirect_url => '/content/5021'
+,p_position => 'top-right'
+,p_class => 'btn-light btn-sm'
+,p_location => 'REGION'
+,p_button_action => 'REDIRECT'
+,p_id_source => 10
+,p_skip_validations => false
+);
+perform button.f_create_button(
+p_id => '49162801-1182-4871-aa70-f6a0bb4f4212'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_region => '4ce30b1a-3bb4-43dd-94fd-3db2858c8e8a'
+,p_sequence => 11
+,p_name => 'TO_CHARTS'
+,p_static_id => 'TAIDIV39D0'
+,p_alias => 'Подробнее'
+,p_condition_type => 'ALWAYS'
+,p_redirect_url => '/content/5022'
+,p_position => 'top-right'
+,p_class => 'btn-light btn-sm'
+,p_location => 'REGION'
+,p_button_action => 'REDIRECT'
+,p_id_source => 10
+,p_skip_validations => false
+);
+perform button.f_create_button(
+p_id => '2e4119d3-74e9-4cfd-b437-19340bb8a007'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_region => '566da909-0bac-4ccf-bfb7-a70538ac8369'
+,p_sequence => 23
+,p_name => 'TO_CARDS'
+,p_static_id => 'NEW_BUTTON_5PFQ1B5W8G'
+,p_alias => 'Подробнее'
+,p_condition_type => 'ALWAYS'
+,p_redirect_url => '/content/5030'
+,p_position => 'top-right'
+,p_class => 'btn-light btn-sm'
+,p_location => 'REGION'
+,p_button_action => 'REDIRECT'
+,p_id_source => 10
+,p_skip_validations => false
+);
+perform button.f_create_button(
+p_id => '5b862d19-30f0-40e9-9924-0e2aa898619f'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_region => '73edf8e1-dc47-4147-b6c2-fcaea26a1f36'
+,p_sequence => 11
+,p_name => 'TO_DATAGRID'
+,p_static_id => 'WWE8N7QGRA'
+,p_alias => 'Подробнее'
+,p_condition_type => 'ALWAYS'
+,p_redirect_url => '/content/5070?clear=5070'
+,p_position => 'top-right'
+,p_class => 'btn-light btn-sm'
+,p_location => 'REGION'
+,p_button_action => 'REDIRECT'
+,p_id_source => 10
+,p_skip_validations => false
+);
+perform button.f_create_button(
+p_id => '865faedf-b3d1-4b8b-97c2-0383fec4da18'
+,p_id_page => '45a1f80e-3900-4f07-8cde-89e476b24529'
+,p_id_region => '77804c98-66ca-4e39-b168-da821fe45d1d'
+,p_sequence => 11
+,p_name => 'TO_TILES'
+,p_static_id => '319N7ZZRXV'
+,p_alias => 'Подробнее'
+,p_condition_type => 'ALWAYS'
+,p_redirect_url => '/content/6050?clear=6050'
+,p_position => 'top-right'
+,p_class => 'btn-light btn-sm'
+,p_location => 'REGION'
+,p_button_action => 'REDIRECT'
+,p_id_source => 10
+,p_skip_validations => false
+);
+if exists(select from page.t_folders where id = 4) then
+call page.p_add_page_to_folder(
+p_id_folder => 4
+,p_page_num => 5020
+);
+end if;
+END;
+$xrad_exp$
