@@ -373,6 +373,26 @@ p_id => 'e6aaad25-c778-4bcb-ac91-a6eab7c019d4'
 ,p_color_column => 'color'
 );
 perform item.f_create_page_item(
+p_id => '905b31c7-f336-4146-8c77-c49f8c392eb9'
+,p_id_page => 'ce54d0b7-7243-440d-9cd8-1ec8244bdde8'
+,p_id_region => '1bd5c922-77b7-498f-a3ad-e8485444231f'
+,p_name => 'P9000_BOOL_ITEMS'
+,p_type => 'SELECT'
+,p_label => 'Пройти валидацию?'
+,p_required => false
+,p_lov => 'SELECT ''Да'' value, True code
+UNION ALL
+SELECT ''Нет'', False'
+,p_is_temp => false
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_seq => 1
+,p_start_new_row => true
+,p_read_only_type => 'NEVER'
+,p_id_source => 10
+,p_protection_level => 'N'
+);
+perform item.f_create_page_item(
 p_id => '07965ebd-1ba4-4c58-b513-8ef6412a9cb1'
 ,p_id_page => 'ce54d0b7-7243-440d-9cd8-1ec8244bdde8'
 ,p_id_region => '10f14b5a-9e78-4432-b96e-07b46e180fc2'
@@ -425,26 +445,6 @@ p_id => '8acd11f1-53c5-4439-856d-124d3ecae608'
 ,p_id_source => 10
 ,p_protection_level => 'N'
 );
-perform item.f_create_page_item(
-p_id => '905b31c7-f336-4146-8c77-c49f8c392eb9'
-,p_id_page => 'ce54d0b7-7243-440d-9cd8-1ec8244bdde8'
-,p_id_region => '1bd5c922-77b7-498f-a3ad-e8485444231f'
-,p_name => 'P9000_BOOL_ITEMS'
-,p_type => 'SELECT'
-,p_label => 'Пройти валидацию?'
-,p_required => false
-,p_lov => 'SELECT ''Да'' value, True code
-UNION ALL
-SELECT ''Нет'', False'
-,p_is_temp => false
-,p_condition_type => 'ALWAYS'
-,p_col_span => 0
-,p_seq => 1
-,p_start_new_row => true
-,p_read_only_type => 'NEVER'
-,p_id_source => 10
-,p_protection_level => 'N'
-);
 perform button.f_create_button(
 p_id => '1639f6a7-c992-4f5d-86e3-942c12fe43f1'
 ,p_id_page => 'ce54d0b7-7243-440d-9cd8-1ec8244bdde8'
@@ -452,6 +452,23 @@ p_id => '1639f6a7-c992-4f5d-86e3-942c12fe43f1'
 ,p_sequence => 10
 ,p_name => 'SUBMIT'
 ,p_static_id => 'CHOOSE_YES'
+,p_alias => 'Отправить'
+,p_condition_type => 'ALWAYS'
+,p_class => 'btn-primary'
+,p_location => 'FORM'
+,p_button_action => 'SUBMIT'
+,p_col_span => 3
+,p_id_source => 10
+,p_skip_validations => false
+,p_set_loading => false
+);
+perform button.f_create_button(
+p_id => '10b920ca-4a22-4997-aa29-d335321e08d1'
+,p_id_page => 'ce54d0b7-7243-440d-9cd8-1ec8244bdde8'
+,p_id_region => '973668b6-eda8-4c97-8792-3a27dbeac977'
+,p_sequence => 10
+,p_name => 'SUBMIT'
+,p_static_id => 'SUBMIT_PASSWORD'
 ,p_alias => 'Отправить'
 ,p_condition_type => 'ALWAYS'
 ,p_class => 'btn-primary'
@@ -480,23 +497,6 @@ p_id => 'df1f182c-c715-4975-b593-4ed6f75970f4'
 ,p_skip_validations => false
 ,p_set_loading => false
 );
-perform button.f_create_button(
-p_id => '10b920ca-4a22-4997-aa29-d335321e08d1'
-,p_id_page => 'ce54d0b7-7243-440d-9cd8-1ec8244bdde8'
-,p_id_region => '973668b6-eda8-4c97-8792-3a27dbeac977'
-,p_sequence => 10
-,p_name => 'SUBMIT'
-,p_static_id => 'SUBMIT_PASSWORD'
-,p_alias => 'Отправить'
-,p_condition_type => 'ALWAYS'
-,p_class => 'btn-primary'
-,p_location => 'FORM'
-,p_button_action => 'SUBMIT'
-,p_col_span => 3
-,p_id_source => 10
-,p_skip_validations => false
-,p_set_loading => false
-);
 call page.p_create_page_validation(
 p_id => '60790f3b-21ab-40bd-ac10-b103e034f96e'
 ,p_id_page => 'ce54d0b7-7243-440d-9cd8-1ec8244bdde8'
@@ -510,6 +510,23 @@ p_id => '60790f3b-21ab-40bd-ac10-b103e034f96e'
 ,p_condition_type => 'EXISTS'
 ,p_condition_first => 'SELECT 1
 WHERE $1 = ''SUBMIT_PASSWORD'''
+,p_condition_first_input => '{REQUEST}'
+,p_id_source => 10
+,p_always_execute => true
+);
+call page.p_create_page_validation(
+p_id => '3ff6cb35-fc89-4530-9ed0-811b9d1d0234'
+,p_id_page => 'ce54d0b7-7243-440d-9cd8-1ec8244bdde8'
+,p_validation_name => 'CHOOSE_YES'
+,p_validation_sequence => 10
+,p_validation_first => '$1=TRUE'
+,p_validation_first_input => '{P9000_BOOL_ITEMS}'
+,p_validation_type => 'SQL_EXPRESSION'
+,p_associated_item => '905b31c7-f336-4146-8c77-c49f8c392eb9'
+,p_error_message => 'Валидация не пройдена (Выберите "Да")'
+,p_condition_type => 'EXISTS'
+,p_condition_first => 'SELECT 1
+WHERE $1 = ''CHOOSE_YES'''
 ,p_condition_first_input => '{REQUEST}'
 ,p_id_source => 10
 ,p_always_execute => true
@@ -560,23 +577,6 @@ p_id => 'cee25ff1-d394-49ee-a417-e9d43be2d793'
 ,p_error_message => 'Некорректная электронная почта!'
 ,p_condition_type => 'SQL_EXPRESSION'
 ,p_condition_first => '$1::VARCHAR = ''CHECK_MAIL'''
-,p_condition_first_input => '{REQUEST}'
-,p_id_source => 10
-,p_always_execute => true
-);
-call page.p_create_page_validation(
-p_id => '3ff6cb35-fc89-4530-9ed0-811b9d1d0234'
-,p_id_page => 'ce54d0b7-7243-440d-9cd8-1ec8244bdde8'
-,p_validation_name => 'CHOOSE_YES'
-,p_validation_sequence => 10
-,p_validation_first => '$1=TRUE'
-,p_validation_first_input => '{P9000_BOOL_ITEMS}'
-,p_validation_type => 'SQL_EXPRESSION'
-,p_associated_item => '905b31c7-f336-4146-8c77-c49f8c392eb9'
-,p_error_message => 'Валидация не пройдена (Выберите "Да")'
-,p_condition_type => 'EXISTS'
-,p_condition_first => 'select 1
-where $1=''CHOOSE_YES'''
 ,p_condition_first_input => '{REQUEST}'
 ,p_id_source => 10
 ,p_always_execute => true
