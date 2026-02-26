@@ -1,0 +1,1427 @@
+-- XRAD_VERSION: 6.4.5.5.5.5
+-- NAME: 5021. Отчёты
+-- ID: 8d795ae5-9e4c-47d3-a940-dcba059599ed
+-- TYPE: PAGE
+
+do
+$xrad_exp$
+BEGIN
+SET CONSTRAINTS ALL DEFERRED ;
+perform set_config('xrad.export','true',true);
+call page.p_delete_page('8d795ae5-9e4c-47d3-a940-dcba059599ed');
+perform page.f_create_page(
+p_id => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_page_name => 'Отчёты'
+,p_page_num => 5021
+,p_page_mode => 'SIDEBAR'
+,p_id_auth => 2
+,p_is_public => false
+,p_page_protection => false
+);
+perform region.f_create_region(
+p_id => 'f50a8e90-1d30-4ef1-a205-a58c13ec27fa'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_parent => '1379c409-56a5-4729-86a7-a5bbaa73711b'
+,p_position => 'body'
+,p_seq => 3
+,p_static_id => 'STANDART'
+,p_title => 'Стандартная таблица'
+,p_toggle => true
+,p_active => true
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => 'd9a8131c-3c36-4026-8021-c2968811e40a'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_parent => '1379c409-56a5-4729-86a7-a5bbaa73711b'
+,p_position => 'body'
+,p_seq => 4
+,p_static_id => 'COLVAL'
+,p_title => 'Пары столбец - значение'
+,p_toggle => true
+,p_active => true
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '4556de50-61ac-4684-806e-35cc6bc40cb7'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_parent => 'f50a8e90-1d30-4ef1-a205-a58c13ec27fa'
+,p_position => 'body'
+,p_seq => 6
+,p_static_id => 'STANDART_TEXT'
+,p_title => 'STANDART_TEXT'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Стандартный шаблон отчёта на примере параметров для выбора из выпадающих списков в настройках.</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '99edfd1f-afd9-4ffb-a7b2-e9f43c407cf2'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_parent => 'f50a8e90-1d30-4ef1-a205-a58c13ec27fa'
+,p_position => 'body'
+,p_seq => 9
+,p_static_id => 'STANDART_OPTIONS_TEXT'
+,p_title => 'STANDART_OPTIONS_TEXT'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Настройки отчёта позволяют:</p><ul>
+<li> установить количество отображаемых строк</li> 
+<li> добавить пангинации</li> 
+<li> отобразить/скрыть заголовки столбцов</li> 
+<li> добавить поле поиска по набору данных</li> 
+<li> задать сообщение, выводимое при отсутствии строк в выборке.</li>
+</ul>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '97a4005b-8b1e-4fbd-9e4b-1c5fb252d188'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_parent => 'd9a8131c-3c36-4026-8021-c2968811e40a'
+,p_position => 'body'
+,p_seq => 13
+,p_static_id => 'COLVAL_TEXT'
+,p_title => 'COLVAL_TEXT'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Альтернативный вариант отчёта с транспонацией столбцов исходной выборки в строки.</p><p>На примере краткой информации о текущем пользователе</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => 'f91c002e-e7e5-4e27-aab5-a37cb51124c3'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_parent => '1379c409-56a5-4729-86a7-a5bbaa73711b'
+,p_position => 'body'
+,p_seq => 24
+,p_static_id => 'REGION_J4FEW38ECP'
+,p_title => 'Сохранение пользовательских шаблонов отчета'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '1379c409-56a5-4729-86a7-a5bbaa73711b'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_position => 'body'
+,p_seq => 2
+,p_static_id => 'CONTAINER'
+,p_title => 'CONTAINER'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": false, "padding": false, "boxShadow": false, "background": false, "containerWidth": 1280, "footerSeparated": false, "headerSeparated": false, "containerCentered": true}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '11dc3b5f-df29-42cf-8a98-baf389502cdf'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_parent => '30a80d1e-30f2-4f66-8fee-7aaf8e3204de'
+,p_position => 'body'
+,p_seq => 10
+,p_static_id => 'REGION_EDSSAVCNJP'
+,p_title => 'FILTERS'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'FORM'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": false, "preset": null, "padding": true, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '33ec49fc-9327-4b72-9ddb-2127a7a596e8'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_position => 'top'
+,p_seq => 1
+,p_static_id => 'BREADCRUMB'
+,p_title => 'BREADCRUMB'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'BREADCRUMBS'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_id_list => 9
+,p_class => 'region-slot-bordered-bottom'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '32538d11-fc5e-49cb-ba90-96019268fedf'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_parent => 'dd928fdc-d0c8-44bc-8b3f-29fea4007347'
+,p_position => 'body'
+,p_seq => 10
+,p_static_id => 'REGION_FWEKC1TQOK'
+,p_title => 'REPORT_FILTER_TEXT'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Отчету можно установить пользовательские фильтры данных по элементам формы.</p>
+<p>Для этого необходимо прописать правильное условие в запросе выборки данных отчета и передать необходимые параметры, которые будут ограничивать выборку.</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": false, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '30a80d1e-30f2-4f66-8fee-7aaf8e3204de'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_parent => 'dd928fdc-d0c8-44bc-8b3f-29fea4007347'
+,p_position => 'body'
+,p_seq => 20
+,p_static_id => 'REGION_S2NRW4RDYZ'
+,p_title => 'REPORT_FILTER'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": true, "preset": null, "padding": false, "boxShadow": true, "background": true, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => 'dd928fdc-d0c8-44bc-8b3f-29fea4007347'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_parent => '1379c409-56a5-4729-86a7-a5bbaa73711b'
+,p_position => 'body'
+,p_seq => 14
+,p_static_id => 'REGION_864L1NBRME'
+,p_title => 'Пользовательские фильтры'
+,p_toggle => true
+,p_active => true
+,p_comp_type => 'WRAPPER'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '2a5c7b41-02a5-448d-aae7-ef59b2d633c3'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_parent => 'f50a8e90-1d30-4ef1-a205-a58c13ec27fa'
+,p_position => 'body'
+,p_seq => 11
+,p_static_id => 'COLUMN_OPTIONS_TEXT'
+,p_title => 'COLUMN_OPTIONS_TEXT'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Настройки столбцов отчёта позволяют:</p><ul>
+<li> изменить тип с текста на ссылку, установить для ссылки иконку</li> 
+<li> добавить возможность сортировки</li> 
+<li> включить столбец в список доступных для поиска</li> 
+<li> задать маску вывода</li> 
+<li> установить ширину, выравнивание и другие настройки отображения.</li>
+</ul>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '230bd935-47a7-4b7f-93cf-a197f0e1b10d'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_parent => 'd9a8131c-3c36-4026-8021-c2968811e40a'
+,p_position => 'body'
+,p_seq => 15
+,p_static_id => 'COLVAL_OPTIONS_TEXT'
+,p_title => 'COLVAL_OPTIONS_TEXT'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Обычно предполагается использование данного варианта для отображения результатов запроса, возвращающего одну строку, но возможно и получение выборки нескольких строк.</p><p>В этом случае появляется смысл в использовании настроек пангинаций и поиска.</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => 'ce83bce7-8501-4855-845e-00aa3c6a452f'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_parent => 'd9a8131c-3c36-4026-8021-c2968811e40a'
+,p_position => 'body'
+,p_seq => 17
+,p_static_id => 'COLVAL_COLUMN_TEXT'
+,p_title => 'COLVAL_COLUMN_TEXT'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Настройки столбцов отчёта позволяют:</p><ul>
+<li> изменить тип с текста на ссылку, установить для ссылки иконку</li> 
+<li> включить столбец в список доступных для поиска</li> 
+<li> задать маску вывода</li> 
+<li> установить выравнивание и другие настройки отображения.</li>
+</ul>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '38a70eca-429f-4b65-9ee1-3f45e50fd16b'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_parent => 'd9a8131c-3c36-4026-8021-c2968811e40a'
+,p_position => 'body'
+,p_seq => 14
+,p_static_id => 'COLVAL_SAMPLE'
+,p_title => 'COLVAL_SAMPLE'
+,p_comp_type => 'REPORT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'SQL'
+,p_source_text => 'SELECT 	id
+		,initcap(users.f_get_fi_by_id(l.id)) "name"
+	  	,l.date_created 
+      	,initcap(users.f_get_fi_by_id(l.created_by)) created_by
+		,l.date_modified
+		,initcap(users.f_get_fi_by_id(l.modified_by)) modified_by		
+FROM users.t_user_list l
+where l.id = users.f$_usr_id($1)'
+,p_source_input => '{APP_USER}'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": true, "preset": null, "padding": false, "boxShadow": true, "background": true, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+);
+call cmp.p_create_report(
+p_id => '38a70eca-429f-4b65-9ee1-3f45e50fd16b'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_enable_search => false
+,p_enable_heading => false
+,p_enable_pagination => false
+,p_row_limit => 1
+,p_appearance => 'COLVAL'
+,p_enable_actions => false
+,p_stripes => true
+,p_hover => true
+,p_cell_padding => true
+,p_row_border => true
+,p_head_wrap => true
+,p_cell_wrap => true
+,p_enable_download => false
+);
+call cmp.p_create_report_column(
+p_id => '255bc416-e6b9-499c-97f4-f8efb8a429ae'
+,p_id_region => '38a70eca-429f-4b65-9ee1-3f45e50fd16b'
+,p_query_column_id => 1
+,p_column_alias => 'id'
+,p_column_display_seq => 1
+,p_column_type => 'HIDDEN'
+,p_sortable => false
+,p_searchable => false
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'NUMBER'
+);
+call cmp.p_create_report_column(
+p_id => '6ed05dbb-07aa-408d-97c9-747bbddbbebc'
+,p_id_region => '38a70eca-429f-4b65-9ee1-3f45e50fd16b'
+,p_query_column_id => 2
+,p_column_alias => 'name'
+,p_column_display_seq => 2
+,p_column_heading => 'Имя пользователя'
+,p_column_type => 'TEXT'
+,p_sortable => false
+,p_searchable => false
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+call cmp.p_create_report_column(
+p_id => '55c60969-8ec9-43e5-8725-d315a8b96a85'
+,p_id_region => '38a70eca-429f-4b65-9ee1-3f45e50fd16b'
+,p_query_column_id => 3
+,p_column_alias => 'date_created'
+,p_column_display_seq => 3
+,p_column_heading => 'Дата создания'
+,p_column_type => 'TEXT'
+,p_sortable => false
+,p_searchable => false
+,p_align => 'left'
+,p_format_mask => 'DD.MM.YYYY HH24:MI:SS'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'DATE'
+);
+call cmp.p_create_report_column(
+p_id => '55c8a203-630a-43ec-91ba-c7154b0b67a4'
+,p_id_region => '38a70eca-429f-4b65-9ee1-3f45e50fd16b'
+,p_query_column_id => 4
+,p_column_alias => 'created_by'
+,p_column_display_seq => 4
+,p_column_heading => 'Создал'
+,p_column_type => 'TEXT'
+,p_sortable => false
+,p_searchable => false
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+call cmp.p_create_report_column(
+p_id => 'b02a29b1-e884-4a76-a4ef-bcae0e800d6c'
+,p_id_region => '38a70eca-429f-4b65-9ee1-3f45e50fd16b'
+,p_query_column_id => 5
+,p_column_alias => 'date_modified'
+,p_column_display_seq => 5
+,p_column_heading => 'Дата изменения'
+,p_column_type => 'TEXT'
+,p_sortable => false
+,p_searchable => false
+,p_align => 'left'
+,p_format_mask => 'DD.MM.YYYY HH24:MI:SS'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'DATE'
+);
+call cmp.p_create_report_column(
+p_id => '7dab6695-27e1-4a49-9526-fb02e5a1b426'
+,p_id_region => '38a70eca-429f-4b65-9ee1-3f45e50fd16b'
+,p_query_column_id => 6
+,p_column_alias => 'modified_by'
+,p_column_display_seq => 6
+,p_column_heading => 'Изменил'
+,p_column_type => 'TEXT'
+,p_sortable => false
+,p_searchable => false
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+perform region.f_create_region(
+p_id => '486ca635-4094-49be-a440-16aa0932d087'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_parent => 'f91c002e-e7e5-4e27-aab5-a37cb51124c3'
+,p_position => 'body'
+,p_seq => 10
+,p_static_id => 'REGION_183R2RU1A9'
+,p_title => 'Описание'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'HTML_TEXT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_source_type => 'TEXT'
+,p_source_text => '<p>Для создания шаблона отчета необходимо чтобы пользователь системы отредактировал отображение колонок отчета через меню "Действия" -> "Колонки".</p>
+<p>Для установки шаблона по умолчанию необходимо чтобы разработчик системы установил, созданный пользователем, шаблон для отображения по умолчанию в атрибутах региона "Репорт" по кнопке "Шаблоны Отчёта".</p>'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": false, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => 'c0cc8d42-8339-475c-a95a-c9ffc3d93733'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_parent => 'd9a8131c-3c36-4026-8021-c2968811e40a'
+,p_position => 'body'
+,p_seq => 16
+,p_static_id => 'COLVAL_OPTIONS_SAMPLE'
+,p_title => 'COLVAL_OPTIONS_SAMPLE'
+,p_comp_type => 'REPORT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'SQL'
+,p_source_text => 'SELECT CONCAT(c.last_name, '' '', c.first_name) fi
+	  ,c.date_of_birth
+      ,c.email
+FROM cli.t_clients c
+WHERE ($1::VARCHAR is null OR c.cli_type LIKE $1::VARCHAR)
+AND   ($2::VARCHAR is null OR extract(year from c.date_of_birth) = $2::BIGINT);'
+,p_source_input => '{P5021_CLI_TYPE,P5021_YEAR_OF_BIRTH}'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": true, "preset": null, "padding": false, "boxShadow": true, "background": true, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+);
+call cmp.p_create_report(
+p_id => 'c0cc8d42-8339-475c-a95a-c9ffc3d93733'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_enable_search => true
+,p_enable_heading => false
+,p_enable_pagination => true
+,p_row_limit => 1
+,p_appearance => 'COLVAL'
+,p_no_data_message => 'Установите параметры для списков в Администрирование - Параметры - Справочники'
+,p_enable_actions => true
+,p_stripes => true
+,p_hover => true
+,p_cell_padding => true
+,p_row_border => true
+,p_head_wrap => true
+,p_cell_wrap => true
+,p_enable_download => false
+);
+call cmp.p_create_report_column(
+p_id => '4f26c192-f1bf-49f1-ba3f-6d3b69961f3e'
+,p_id_region => 'c0cc8d42-8339-475c-a95a-c9ffc3d93733'
+,p_query_column_id => 2
+,p_column_alias => 'date_of_birth'
+,p_column_display_seq => 20
+,p_column_heading => 'Дата рождения'
+,p_column_type => 'TEXT'
+,p_sortable => true
+,p_searchable => true
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'DATE'
+);
+call cmp.p_create_report_column(
+p_id => '65106e5f-cbdb-4cd0-ab15-df26d84a962b'
+,p_id_region => 'c0cc8d42-8339-475c-a95a-c9ffc3d93733'
+,p_query_column_id => 3
+,p_column_alias => 'email'
+,p_column_display_seq => 30
+,p_column_heading => 'Электронная почта'
+,p_column_type => 'TEXT'
+,p_sortable => true
+,p_searchable => true
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+call cmp.p_create_report_column(
+p_id => '5d499524-b670-41a9-9c6e-bea36a407918'
+,p_id_region => 'c0cc8d42-8339-475c-a95a-c9ffc3d93733'
+,p_query_column_id => 1
+,p_column_alias => 'fi'
+,p_column_display_seq => 10
+,p_column_heading => 'ФИ'
+,p_column_type => 'TEXT'
+,p_sortable => true
+,p_searchable => true
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+perform region.f_create_region(
+p_id => '45c5bfe4-1d10-44ec-ab87-0590a7f701bb'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_parent => 'f50a8e90-1d30-4ef1-a205-a58c13ec27fa'
+,p_position => 'body'
+,p_seq => 7
+,p_static_id => 'STANDART_SAMPLE'
+,p_title => 'STANDART_SAMPLE'
+,p_comp_type => 'REPORT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'SQL'
+,p_source_text => 'SELECT CONCAT(c.last_name, '' '', c.first_name) fi
+	  ,c.date_of_birth
+      ,c.email
+FROM cli.t_clients c
+WHERE ($1::VARCHAR is null OR c.cli_type LIKE $1::VARCHAR)
+AND   ($2::VARCHAR is null OR extract(year from c.date_of_birth) = $2::BIGINT);'
+,p_source_input => '{P5021_CLI_TYPE,P5021_YEAR_OF_BIRTH}'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": true, "preset": null, "padding": false, "boxShadow": true, "background": true, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+);
+call cmp.p_create_report(
+p_id => '45c5bfe4-1d10-44ec-ab87-0590a7f701bb'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_enable_search => true
+,p_enable_heading => true
+,p_enable_pagination => true
+,p_row_limit => 5
+,p_appearance => 'STANDART'
+,p_enable_actions => true
+,p_stripes => true
+,p_hover => true
+,p_cell_padding => true
+,p_row_border => true
+,p_head_wrap => true
+,p_cell_wrap => true
+,p_enable_download => true
+,p_csv_separator => ';'
+,p_download_name => 'standart_report'
+,p_csv_encoding => 'utf-8'
+,p_download_formats => '{CSV,XLSX}'
+,p_enable_save_report => true
+,p_enable_save_public_report => true
+);
+call cmp.p_create_report_column(
+p_id => 'ae85e7df-df36-48fa-8b6e-42ad2c75cb4b'
+,p_id_region => '45c5bfe4-1d10-44ec-ab87-0590a7f701bb'
+,p_query_column_id => 3
+,p_column_alias => 'email'
+,p_column_display_seq => 30
+,p_column_heading => 'Электронная почта'
+,p_column_type => 'TEXT'
+,p_sortable => true
+,p_searchable => true
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+call cmp.p_create_report_column(
+p_id => '1ffadc60-774f-4205-a280-e2e4916c5c45'
+,p_id_region => '45c5bfe4-1d10-44ec-ab87-0590a7f701bb'
+,p_query_column_id => 2
+,p_column_alias => 'date_of_birth'
+,p_column_display_seq => 20
+,p_column_heading => 'Дата рождения'
+,p_column_type => 'TEXT'
+,p_sortable => true
+,p_searchable => true
+,p_align => 'left'
+,p_format_mask => 'DD.MM.YYYY'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'DATE'
+);
+call cmp.p_create_report_column(
+p_id => 'bd1e205e-91c8-4e0a-bff8-344dcf4b577b'
+,p_id_region => '45c5bfe4-1d10-44ec-ab87-0590a7f701bb'
+,p_query_column_id => 1
+,p_column_alias => 'fi'
+,p_column_display_seq => 10
+,p_column_heading => 'ФИ'
+,p_column_type => 'TEXT'
+,p_sortable => true
+,p_searchable => true
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+perform region.f_create_region(
+p_id => 'acf7ed79-78bf-499f-9dec-9f0e3f077dd7'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_parent => 'f50a8e90-1d30-4ef1-a205-a58c13ec27fa'
+,p_position => 'body'
+,p_seq => 10
+,p_static_id => 'STANDART_OPTIONS_SAMPLE'
+,p_title => 'STANDART_OPTIONS_SAMPLE'
+,p_comp_type => 'REPORT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'SQL'
+,p_source_text => 'SELECT CONCAT(c.last_name, '' '', c.first_name) fi
+	  ,c.date_of_birth
+      ,c.email
+FROM cli.t_clients c
+WHERE ($1::VARCHAR is null OR c.cli_type LIKE $1::VARCHAR)
+AND   ($2::VARCHAR is null OR extract(year from c.date_of_birth) = $2::BIGINT);'
+,p_source_input => '{P5021_CLI_TYPE,P5021_YEAR_OF_BIRTH}'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": true, "preset": null, "padding": false, "boxShadow": true, "background": true, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+);
+call cmp.p_create_report(
+p_id => 'acf7ed79-78bf-499f-9dec-9f0e3f077dd7'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_enable_search => true
+,p_enable_heading => false
+,p_enable_pagination => true
+,p_row_limit => 3
+,p_appearance => 'STANDART'
+,p_no_data_message => 'Установите параметры для списков в Администрирование - Параметры - Справочники'
+,p_enable_actions => true
+,p_stripes => true
+,p_hover => true
+,p_cell_padding => true
+,p_row_border => true
+,p_head_wrap => true
+,p_cell_wrap => true
+,p_enable_download => true
+,p_csv_separator => ';'
+,p_download_name => 'standart_report'
+,p_csv_encoding => 'utf-8'
+,p_download_formats => '{CSV,XLSX}'
+);
+call cmp.p_create_report_column(
+p_id => 'a3d667b4-e6b5-465e-817b-546e4aa29d1c'
+,p_id_region => 'acf7ed79-78bf-499f-9dec-9f0e3f077dd7'
+,p_query_column_id => 3
+,p_column_alias => 'email'
+,p_column_display_seq => 30
+,p_column_type => 'TEXT'
+,p_sortable => true
+,p_searchable => true
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+call cmp.p_create_report_column(
+p_id => '26e1501b-ec13-49e8-9490-0fbd657350d1'
+,p_id_region => 'acf7ed79-78bf-499f-9dec-9f0e3f077dd7'
+,p_query_column_id => 2
+,p_column_alias => 'date_of_birth'
+,p_column_display_seq => 20
+,p_column_type => 'TEXT'
+,p_sortable => true
+,p_searchable => true
+,p_align => 'left'
+,p_format_mask => 'DD.MM.YYYY'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'DATE'
+);
+call cmp.p_create_report_column(
+p_id => '8c20a2a6-43b0-4c24-ba50-35bdffa0b618'
+,p_id_region => 'acf7ed79-78bf-499f-9dec-9f0e3f077dd7'
+,p_query_column_id => 1
+,p_column_alias => 'fi'
+,p_column_display_seq => 10
+,p_column_heading => 'ФИ'
+,p_column_type => 'TEXT'
+,p_sortable => true
+,p_searchable => true
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+perform region.f_create_region(
+p_id => '467edafd-dbe1-4a78-9b27-55d7adbd157c'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_parent => 'd9a8131c-3c36-4026-8021-c2968811e40a'
+,p_position => 'body'
+,p_seq => 18
+,p_static_id => 'COLVAL_COLUMN_SAMPLE'
+,p_title => 'COLVAL_COLUMN_SAMPLE'
+,p_comp_type => 'REPORT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'SQL'
+,p_source_text => 'SELECT 	id
+		,initcap(users.f_get_fi_by_id(l.id)) "name"
+	  	,l.date_created 
+      	,initcap(users.f_get_fi_by_id(l.created_by)) created_by
+		,l.date_modified
+		,initcap(users.f_get_fi_by_id(l.modified_by)) modified_by		
+FROM users.t_user_list l
+where l.id = users.f$_usr_id($1)'
+,p_source_input => '{APP_USER}'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": true, "preset": null, "padding": false, "boxShadow": true, "background": true, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+);
+call cmp.p_create_report(
+p_id => '467edafd-dbe1-4a78-9b27-55d7adbd157c'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_enable_search => false
+,p_enable_heading => false
+,p_enable_pagination => false
+,p_row_limit => 1
+,p_appearance => 'COLVAL'
+,p_enable_actions => false
+,p_stripes => true
+,p_hover => true
+,p_cell_padding => true
+,p_row_border => true
+,p_head_wrap => true
+,p_cell_wrap => true
+,p_enable_download => false
+);
+call cmp.p_create_report_column(
+p_id => '1eaa3d97-871b-4d20-b015-ee6f315bcb9c'
+,p_id_region => '467edafd-dbe1-4a78-9b27-55d7adbd157c'
+,p_query_column_id => 1
+,p_column_alias => 'id'
+,p_column_display_seq => 1
+,p_column_type => 'HIDDEN'
+,p_sortable => false
+,p_searchable => false
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'NUMBER'
+);
+call cmp.p_create_report_column(
+p_id => '9c0c5d93-5fa3-4357-8559-d0b5c2e08eb1'
+,p_id_region => '467edafd-dbe1-4a78-9b27-55d7adbd157c'
+,p_query_column_id => 2
+,p_column_alias => 'name'
+,p_column_display_seq => 2
+,p_column_heading => 'Имя пользователя'
+,p_column_type => 'TEXT'
+,p_sortable => false
+,p_searchable => false
+,p_align => 'center'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+call cmp.p_create_report_column(
+p_id => '8cccc2ec-2e81-426e-b6b1-2416f9613a90'
+,p_id_region => '467edafd-dbe1-4a78-9b27-55d7adbd157c'
+,p_query_column_id => 3
+,p_column_alias => 'date_created'
+,p_column_display_seq => 3
+,p_column_heading => 'Дата создания'
+,p_column_type => 'TEXT'
+,p_sortable => false
+,p_searchable => false
+,p_align => 'right'
+,p_format_mask => 'DD.MM.YYYY HH24:MI:SS'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'DATE'
+);
+call cmp.p_create_report_column(
+p_id => '4c61c468-8203-4aa5-86b1-249b104b9fc4'
+,p_id_region => '467edafd-dbe1-4a78-9b27-55d7adbd157c'
+,p_query_column_id => 4
+,p_column_alias => 'created_by'
+,p_column_display_seq => 4
+,p_column_heading => 'Создал'
+,p_column_type => 'TEXT'
+,p_sortable => false
+,p_searchable => false
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+call cmp.p_create_report_column(
+p_id => 'fc7669e6-89d3-4c05-bde0-db35833a2ebd'
+,p_id_region => '467edafd-dbe1-4a78-9b27-55d7adbd157c'
+,p_query_column_id => 5
+,p_column_alias => 'date_modified'
+,p_column_display_seq => 5
+,p_column_heading => 'Дата изменения'
+,p_column_type => 'TEXT'
+,p_sortable => false
+,p_searchable => false
+,p_align => 'right'
+,p_format_mask => 'DD/MonthYYYY HH24-MI-SS'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'DATE'
+);
+call cmp.p_create_report_column(
+p_id => 'dcecdd62-9efd-4b02-83d8-43f5d680fde0'
+,p_id_region => '467edafd-dbe1-4a78-9b27-55d7adbd157c'
+,p_query_column_id => 6
+,p_column_alias => 'modified_by'
+,p_column_display_seq => 6
+,p_column_heading => 'Изменил'
+,p_column_type => 'TEXT'
+,p_sortable => false
+,p_searchable => false
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+perform region.f_create_region(
+p_id => 'b3b7de48-f321-4092-a61c-0937b61d4fc0'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_parent => 'f50a8e90-1d30-4ef1-a205-a58c13ec27fa'
+,p_position => 'body'
+,p_seq => 22
+,p_static_id => 'COLUMN_OPTIONS_SAMPLE'
+,p_title => 'COLUMN_OPTIONS_SAMPLE'
+,p_comp_type => 'REPORT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_source_type => 'SQL'
+,p_source_text => 'SELECT CONCAT(c.last_name, '' '', c.first_name) fi
+	  ,c.date_of_birth
+      ,c.email
+FROM cli.t_clients c
+WHERE ($1::VARCHAR is null OR c.cli_type LIKE $1::VARCHAR)
+AND   ($2::VARCHAR is null OR extract(year from c.date_of_birth) = $2::BIGINT);'
+,p_source_input => '{P5021_CLI_TYPE,P5021_YEAR_OF_BIRTH}'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": true, "preset": null, "padding": false, "boxShadow": true, "background": true, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+);
+call cmp.p_create_report(
+p_id => 'b3b7de48-f321-4092-a61c-0937b61d4fc0'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_enable_search => true
+,p_enable_heading => true
+,p_enable_pagination => true
+,p_row_limit => 3
+,p_appearance => 'STANDART'
+,p_no_data_message => 'Установите параметры для списков в Администрирование - Параметры - Справочники'
+,p_enable_actions => true
+,p_stripes => true
+,p_hover => true
+,p_cell_padding => true
+,p_row_border => true
+,p_head_wrap => true
+,p_cell_wrap => true
+,p_enable_download => true
+,p_csv_separator => ';'
+,p_download_name => 'standart_report'
+,p_csv_encoding => 'utf-8'
+,p_download_formats => '{CSV,XLSX}'
+);
+call cmp.p_create_report_column(
+p_id => '24e22536-ed57-4f34-bee0-4b41953e37c8'
+,p_id_region => 'b3b7de48-f321-4092-a61c-0937b61d4fc0'
+,p_query_column_id => 2
+,p_column_alias => 'date_of_birth'
+,p_column_display_seq => 20
+,p_column_heading => 'Дата рождения'
+,p_column_type => 'TEXT'
+,p_sortable => true
+,p_searchable => true
+,p_align => 'left'
+,p_format_mask => 'DD.MM.YYYY'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'DATE'
+);
+call cmp.p_create_report_column(
+p_id => 'ad7e76d1-2b5c-42a0-9951-2bd8ceba270c'
+,p_id_region => 'b3b7de48-f321-4092-a61c-0937b61d4fc0'
+,p_query_column_id => 3
+,p_column_alias => 'email'
+,p_column_display_seq => 30
+,p_column_heading => 'Электронная почта'
+,p_column_type => 'TEXT'
+,p_sortable => true
+,p_searchable => true
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+call cmp.p_create_report_column(
+p_id => '9018ec46-224e-4372-9254-3e77ba9a11f3'
+,p_id_region => 'b3b7de48-f321-4092-a61c-0937b61d4fc0'
+,p_query_column_id => 1
+,p_column_alias => 'fi'
+,p_column_display_seq => 10
+,p_column_heading => 'ФИ'
+,p_column_type => 'TEXT'
+,p_sortable => true
+,p_searchable => true
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+perform region.f_create_region(
+p_id => '85d78055-0296-4c1e-b6c4-fa7e98bc3ee7'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_parent => '30a80d1e-30f2-4f66-8fee-7aaf8e3204de'
+,p_position => 'body'
+,p_seq => 20
+,p_static_id => 'REPORT_WITH_FILTERS'
+,p_title => 'REPORT'
+,p_comp_type => 'REPORT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_source_type => 'SQL'
+,p_source_text => 'SELECT CONCAT(c.last_name, '' '', c.first_name) fi
+	  ,c.date_of_birth
+      ,c.email
+FROM cli.t_clients c
+WHERE ($1::VARCHAR is null OR c.cli_type LIKE $1::VARCHAR)
+AND   ($2::VARCHAR is null OR extract(year from c.date_of_birth) = $2::BIGINT);'
+,p_source_input => '{P5021_CLI_TYPE,P5021_YEAR_OF_BIRTH}'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": false, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+);
+call cmp.p_create_report(
+p_id => '85d78055-0296-4c1e-b6c4-fa7e98bc3ee7'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_enable_search => true
+,p_enable_heading => true
+,p_enable_pagination => true
+,p_row_limit => 5
+,p_appearance => 'STANDART'
+,p_enable_actions => true
+,p_stripes => true
+,p_hover => true
+,p_cell_padding => true
+,p_row_border => true
+,p_head_wrap => true
+,p_cell_wrap => true
+,p_enable_download => false
+);
+call cmp.p_create_report_column(
+p_id => '1db5252d-ebc3-46dd-886e-c976c57af516'
+,p_id_region => '85d78055-0296-4c1e-b6c4-fa7e98bc3ee7'
+,p_query_column_id => 2
+,p_column_alias => 'date_of_birth'
+,p_column_display_seq => 20
+,p_column_heading => 'Дата рождения'
+,p_column_type => 'TEXT'
+,p_sortable => true
+,p_searchable => true
+,p_align => 'center'
+,p_format_mask => 'DD.MM.YYYY'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'DATE'
+);
+call cmp.p_create_report_column(
+p_id => '7f4a19c8-4457-430e-b08d-94786d3ac607'
+,p_id_region => '85d78055-0296-4c1e-b6c4-fa7e98bc3ee7'
+,p_query_column_id => 3
+,p_column_alias => 'email'
+,p_column_display_seq => 30
+,p_column_heading => 'Эл. почта'
+,p_column_type => 'TEXT'
+,p_sortable => true
+,p_searchable => true
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+call cmp.p_create_report_column(
+p_id => '78befab8-8cc8-4f4b-8ee6-67df3527d085'
+,p_id_region => '85d78055-0296-4c1e-b6c4-fa7e98bc3ee7'
+,p_query_column_id => 1
+,p_column_alias => 'fi'
+,p_column_display_seq => 10
+,p_column_heading => 'ФИ'
+,p_column_type => 'TEXT'
+,p_sortable => true
+,p_searchable => true
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+perform region.f_create_region(
+p_id => 'bbbf7584-4280-41ee-911d-0a2e9d8d6b91'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_parent => 'f91c002e-e7e5-4e27-aab5-a37cb51124c3'
+,p_position => 'body'
+,p_seq => 20
+,p_static_id => 'REGION_RCD6SEO3K7'
+,p_title => 'REPORT_TEMPLATES'
+,p_comp_type => 'REPORT'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_source_type => 'SQL'
+,p_source_text => 'SELECT 
+  last_name,
+  first_name,
+  phone,
+  date_of_birth,
+  email
+FROM cli.t_clients;'
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": true, "preset": null, "padding": false, "boxShadow": true, "background": true, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+);
+call cmp.p_create_report(
+p_id => 'bbbf7584-4280-41ee-911d-0a2e9d8d6b91'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_enable_search => true
+,p_enable_heading => true
+,p_enable_pagination => true
+,p_row_limit => 5
+,p_appearance => 'STANDART'
+,p_enable_actions => true
+,p_stripes => true
+,p_hover => true
+,p_cell_padding => true
+,p_row_border => true
+,p_head_wrap => true
+,p_cell_wrap => true
+,p_enable_download => false
+);
+call cmp.p_create_report_column(
+p_id => 'dece48f6-593d-4a6d-a22e-d4fcd05a2df4'
+,p_id_region => 'bbbf7584-4280-41ee-911d-0a2e9d8d6b91'
+,p_query_column_id => 2
+,p_column_alias => 'first_name'
+,p_column_display_seq => 30
+,p_column_heading => 'Имя'
+,p_column_type => 'TEXT'
+,p_sortable => true
+,p_searchable => true
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+call cmp.p_create_report_column(
+p_id => 'a95609a3-37fa-452d-a452-914752e89519'
+,p_id_region => 'bbbf7584-4280-41ee-911d-0a2e9d8d6b91'
+,p_query_column_id => 4
+,p_column_alias => 'date_of_birth'
+,p_column_display_seq => 60
+,p_column_heading => 'Дата рождения'
+,p_column_type => 'TEXT'
+,p_sortable => true
+,p_searchable => true
+,p_align => 'center'
+,p_format_mask => 'DD.MM.YYYY'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'DATE'
+);
+call cmp.p_create_report_column(
+p_id => '6d13701b-eef3-4fad-95ac-12b8fd197658'
+,p_id_region => 'bbbf7584-4280-41ee-911d-0a2e9d8d6b91'
+,p_query_column_id => 3
+,p_column_alias => 'phone'
+,p_column_display_seq => 50
+,p_column_heading => 'Телефон'
+,p_column_type => 'TEXT'
+,p_sortable => false
+,p_searchable => true
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+call cmp.p_create_report_column(
+p_id => 'db73c4d0-de5a-4779-a182-0461875b7488'
+,p_id_region => 'bbbf7584-4280-41ee-911d-0a2e9d8d6b91'
+,p_query_column_id => 5
+,p_column_alias => 'email'
+,p_column_display_seq => 70
+,p_column_heading => 'Электронная почта'
+,p_column_type => 'TEXT'
+,p_sortable => false
+,p_searchable => true
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+call cmp.p_create_report_column(
+p_id => '4894430c-ba1c-4bd8-b5ed-b46b15d20022'
+,p_id_region => 'bbbf7584-4280-41ee-911d-0a2e9d8d6b91'
+,p_query_column_id => 1
+,p_column_alias => 'last_name'
+,p_column_display_seq => 20
+,p_column_heading => 'Фамилия'
+,p_column_type => 'TEXT'
+,p_sortable => true
+,p_searchable => true
+,p_align => 'left'
+,p_condition_type => 'ALWAYS'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_generic => false
+,p_data_type => 'STRING'
+);
+call cmp.p_insert_saved_report(
+p_id => '19c776f7-eb1d-4d16-ace9-6a51b36be5cd'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_region => '38a70eca-429f-4b65-9ee1-3f45e50fd16b'
+,p_app_user => 'XRAD_DEFAULT'
+,p_report_seq => 10
+,p_is_private => false
+,p_is_default => true
+,p_report_columns => '{id,name,date_created,created_by,date_modified,modified_by}'
+);
+call cmp.p_insert_saved_report(
+p_id => '5af4734f-de9f-423e-b9b5-12a3317e290d'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_region => '467edafd-dbe1-4a78-9b27-55d7adbd157c'
+,p_app_user => 'XRAD_DEFAULT'
+,p_report_seq => 10
+,p_is_private => false
+,p_is_default => true
+,p_report_columns => '{id,name,date_created,created_by,date_modified,modified_by}'
+);
+call cmp.p_insert_saved_report(
+p_id => 'ec3e7bdf-84a0-48ea-9feb-bb6066944502'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_region => 'bbbf7584-4280-41ee-911d-0a2e9d8d6b91'
+,p_app_user => 'XRAD_DEFAULT'
+,p_report_seq => 10
+,p_is_private => false
+,p_is_default => true
+,p_report_columns => '{first_name,last_name,email,phone}'
+);
+call cmp.p_insert_saved_report(
+p_id => '52ec9a26-7419-463e-8e24-8b1f8b328e65'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_region => '45c5bfe4-1d10-44ec-ab87-0590a7f701bb'
+,p_app_user => 'XRAD_DEFAULT'
+,p_report_seq => 10
+,p_is_private => false
+,p_is_default => true
+,p_report_columns => '{date_of_birth,email,fi}'
+);
+call cmp.p_insert_saved_report(
+p_id => '3eaeda1a-173c-4302-ad8a-f2ae0f2801ee'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_region => 'acf7ed79-78bf-499f-9dec-9f0e3f077dd7'
+,p_app_user => 'XRAD_DEFAULT'
+,p_report_seq => 10
+,p_is_private => false
+,p_is_default => true
+,p_report_columns => '{date_of_birth,email,fi}'
+);
+call cmp.p_insert_saved_report(
+p_id => 'c474b5d3-6e78-472a-93e5-75576cc69e62'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_region => 'b3b7de48-f321-4092-a61c-0937b61d4fc0'
+,p_app_user => 'XRAD_DEFAULT'
+,p_report_seq => 10
+,p_is_private => false
+,p_is_default => true
+,p_report_columns => '{date_of_birth,email,fi}'
+);
+call cmp.p_insert_saved_report(
+p_id => '76af9868-1482-4729-99db-057369e41efa'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_region => 'c0cc8d42-8339-475c-a95a-c9ffc3d93733'
+,p_app_user => 'XRAD_DEFAULT'
+,p_report_seq => 10
+,p_is_private => false
+,p_is_default => true
+,p_report_columns => '{date_of_birth,email,fi}'
+);
+call cmp.p_insert_saved_report(
+p_id => '9fb82a49-5105-4da2-94a6-eff70e4a3e8a'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_region => '85d78055-0296-4c1e-b6c4-fa7e98bc3ee7'
+,p_app_user => 'XRAD_DEFAULT'
+,p_report_seq => 10
+,p_is_private => false
+,p_is_default => true
+,p_report_columns => '{date_of_birth,email,fi}'
+);
+perform item.f_create_page_item(
+p_id => 'b502c9bd-2944-4076-b89a-74ea1503d351'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_name => 'P5021_CHOOSED_ROWS'
+,p_type => 'HIDDEN'
+,p_required => false
+,p_is_temp => false
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_seq => 10
+,p_start_new_row => true
+,p_read_only_type => 'NEVER'
+,p_id_source => 10
+,p_protection_level => 'N'
+);
+perform item.f_create_page_item(
+p_id => '3af656db-db93-4047-b1cf-5081fe802250'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_region => '11dc3b5f-df29-42cf-8a98-baf389502cdf'
+,p_name => 'P5021_YEAR_OF_BIRTH'
+,p_type => 'TEXT'
+,p_label => 'Год рождения'
+,p_required => false
+,p_is_temp => false
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_seq => 20
+,p_mask => '9999'
+,p_js_settings => '{
+  "date": true
+}'
+,p_max_length => 4
+,p_start_new_row => false
+,p_read_only_type => 'NEVER'
+,p_id_source => 10
+,p_tooltip => 'Введите только год рождения'
+,p_protection_level => 'N'
+);
+perform item.f_create_page_item(
+p_id => '9f57da25-35ae-490e-9c01-f355998ba5b4'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_region => '11dc3b5f-df29-42cf-8a98-baf389502cdf'
+,p_name => 'P5021_CLI_TYPE'
+,p_type => 'SELECT'
+,p_label => 'Тип клиента:'
+,p_required => false
+,p_lov => 'SELECT ''Физ. лицо''  as value, ''FL'' code
+UNION
+SELECT ''Юл. лицо'', ''UL'''
+,p_is_temp => false
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_seq => 20
+,p_start_new_row => false
+,p_read_only_type => 'NEVER'
+,p_id_source => 10
+,p_protection_level => 'N'
+);
+perform button.f_create_button(
+p_id => 'c34a6e71-fec7-4eb3-99bf-da6052385757'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_id_region => '11dc3b5f-df29-42cf-8a98-baf389502cdf'
+,p_sequence => 30
+,p_name => 'SEARCH'
+,p_static_id => 'NEW_BUTTON_P825E7NH8I'
+,p_alias => 'Применить'
+,p_condition_type => 'ALWAYS'
+,p_class => 'btn-primary'
+,p_location => 'FORM'
+,p_button_action => 'DYNAMIC'
+,p_col_span => 0
+,p_id_source => 10
+,p_skip_validations => false
+,p_set_loading => false
+);
+perform da.f_create_event(
+p_id => '0a84b12e-5088-4685-ae0b-342e99be7a6d'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_event_name => 'NEW_EVENT'
+,p_event_sequence => 10
+,p_triggering_element_type => 'BUTTON'
+,p_triggering_button_id => 'c34a6e71-fec7-4eb3-99bf-da6052385757'
+,p_bind_event_type => 'click'
+,p_condition_type => 'ALWAYS'
+,p_id_source => 10
+);
+perform da.f_create_action(
+p_id => 'd3ae2b07-3c51-4789-a1f4-b3bee0f7fd29'
+,p_id_event => '0a84b12e-5088-4685-ae0b-342e99be7a6d'
+,p_id_page => '8d795ae5-9e4c-47d3-a940-dcba059599ed'
+,p_init_on_load => false
+,p_code => 'jsAPI.component(''REPORT_WITH_FILTERS'').refresh()'
+,p_sequence => 10
+);
+if exists(select from page.t_folders where id = 5) then
+call page.p_add_page_to_folder(
+p_id_folder => 5
+,p_page_num => 5021
+);
+end if;
+END;
+$xrad_exp$
