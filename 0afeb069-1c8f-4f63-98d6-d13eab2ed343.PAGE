@@ -1,0 +1,406 @@
+-- XRAD_VERSION: 6.3.4.4.4.4
+-- NAME: 3010. Параметр
+-- ID: 0afeb069-1c8f-4f63-98d6-d13eab2ed343
+-- TYPE: PAGE
+
+do
+$xrad_exp$
+BEGIN
+SET CONSTRAINTS ALL DEFERRED ;
+perform set_config('xrad.export','true',true);
+call page.p_delete_page('0afeb069-1c8f-4f63-98d6-d13eab2ed343');
+perform page.f_create_page(
+p_id => '0afeb069-1c8f-4f63-98d6-d13eab2ed343'
+,p_page_name => 'Параметр'
+,p_page_num => 3010
+,p_page_mode => 'MODAL'
+,p_id_auth => 2
+,p_is_public => false
+,p_page_protection => false
+);
+perform region.f_create_region(
+p_id => '17d2d351-882b-4e8b-87a4-4c06e9ec37c9'
+,p_id_page => '0afeb069-1c8f-4f63-98d6-d13eab2ed343'
+,p_position => 'footer'
+,p_seq => 1
+,p_static_id => 'BUTTONS'
+,p_title => 'BUTTONS'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'BUTTONS'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"bodyBorder": false, "gridLayout": "grid", "bodyPadding": false, "footerBorder": false, "headerBorder": true, "regionBorder": false, "footerPadding": false, "headerPadding": true, "bodyBackground": false, "containerWidth": null, "childrenPadding": false, "footerBackground": false, "headerBackground": true, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => 'bd84d03f-137e-4a56-9c4c-e2f7f8699e6d'
+,p_id_page => '0afeb069-1c8f-4f63-98d6-d13eab2ed343'
+,p_position => 'body'
+,p_seq => 1
+,p_static_id => 'REG_PAR_1'
+,p_title => 'Параметры 1-5'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'FORM'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => true
+,p_start_new_row => true
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform region.f_create_region(
+p_id => '82793cf8-595b-4022-a972-29683d230c91'
+,p_id_page => '0afeb069-1c8f-4f63-98d6-d13eab2ed343'
+,p_position => 'body'
+,p_seq => 0
+,p_static_id => 'MAIN_PARAM'
+,p_title => 'MAIN_PARAM'
+,p_toggle => false
+,p_active => false
+,p_comp_type => 'FORM'
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_show_header => false
+,p_start_new_row => true
+,p_settings => '{"border": false, "padding": false, "boxShadow": false, "background": false, "containerWidth": null, "footerSeparated": false, "headerSeparated": false, "containerCentered": false}'
+,p_id_source => 10
+,p_generic_columns => false
+,p_store_state => false
+);
+perform item.f_create_page_item(
+p_id => '50c7f163-b3f8-4f5f-841c-de18284bc928'
+,p_id_page => '0afeb069-1c8f-4f63-98d6-d13eab2ed343'
+,p_id_region => '82793cf8-595b-4022-a972-29683d230c91'
+,p_name => 'P3010_CODE'
+,p_type => 'TEXT'
+,p_label => 'Код'
+,p_required => true
+,p_is_temp => false
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_seq => 2
+,p_start_new_row => false
+,p_read_only_type => 'NEVER'
+,p_id_source => 10
+,p_protection_level => 'N'
+);
+perform item.f_create_page_item(
+p_id => '01d86871-ae73-43eb-847f-83a35ce777dc'
+,p_id_page => '0afeb069-1c8f-4f63-98d6-d13eab2ed343'
+,p_id_region => '82793cf8-595b-4022-a972-29683d230c91'
+,p_name => 'P3010_NAME'
+,p_type => 'TEXT'
+,p_label => 'Параметр'
+,p_required => true
+,p_is_temp => false
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_seq => 3
+,p_start_new_row => false
+,p_read_only_type => 'NEVER'
+,p_id_source => 10
+,p_protection_level => 'N'
+);
+perform item.f_create_page_item(
+p_id => '67350445-a3fd-4ffa-9679-59dedc78c497'
+,p_id_page => '0afeb069-1c8f-4f63-98d6-d13eab2ed343'
+,p_id_region => 'bd84d03f-137e-4a56-9c4c-e2f7f8699e6d'
+,p_name => 'P3010_DESC1'
+,p_type => 'TEXT'
+,p_placeholder => 'Параметр № 1 Описание'
+,p_required => false
+,p_is_temp => false
+,p_condition_type => 'ALWAYS'
+,p_col_span => 12
+,p_seq => 1
+,p_start_new_row => true
+,p_read_only_type => 'NEVER'
+,p_id_source => 10
+,p_protection_level => 'N'
+);
+perform item.f_create_page_item(
+p_id => '3b1ce116-345e-4416-b4c8-d920a3ecc941'
+,p_id_page => '0afeb069-1c8f-4f63-98d6-d13eab2ed343'
+,p_id_region => 'bd84d03f-137e-4a56-9c4c-e2f7f8699e6d'
+,p_name => 'P3010_N1'
+,p_type => 'TEXT'
+,p_placeholder => 'Число 1'
+,p_required => false
+,p_is_temp => false
+,p_condition_type => 'ALWAYS'
+,p_col_span => 3
+,p_seq => 2
+,p_start_new_row => true
+,p_read_only_type => 'NEVER'
+,p_id_source => 10
+,p_protection_level => 'N'
+);
+perform item.f_create_page_item(
+p_id => '98a51186-2585-4b3e-86ff-5f35808338a9'
+,p_id_page => '0afeb069-1c8f-4f63-98d6-d13eab2ed343'
+,p_id_region => 'bd84d03f-137e-4a56-9c4c-e2f7f8699e6d'
+,p_name => 'P3010_D1'
+,p_type => 'DATE_FIELD'
+,p_placeholder => 'Дата 1'
+,p_required => false
+,p_is_temp => false
+,p_condition_type => 'ALWAYS'
+,p_col_span => 3
+,p_seq => 3
+,p_start_new_row => false
+,p_read_only_type => 'NEVER'
+,p_id_source => 10
+,p_protection_level => 'N'
+);
+perform item.f_create_page_item(
+p_id => '3ecea7a8-1f8b-429d-b62b-f124de2e873d'
+,p_id_page => '0afeb069-1c8f-4f63-98d6-d13eab2ed343'
+,p_id_region => 'bd84d03f-137e-4a56-9c4c-e2f7f8699e6d'
+,p_name => 'P3010_C1'
+,p_type => 'TEXT'
+,p_placeholder => 'Строка 1'
+,p_required => false
+,p_is_temp => false
+,p_condition_type => 'ALWAYS'
+,p_col_span => 6
+,p_seq => 4
+,p_start_new_row => false
+,p_read_only_type => 'NEVER'
+,p_id_source => 10
+,p_protection_level => 'N'
+);
+perform item.f_create_page_item(
+p_id => '3502a927-29c5-47e6-878c-d3ce752e24a3'
+,p_id_page => '0afeb069-1c8f-4f63-98d6-d13eab2ed343'
+,p_id_region => '82793cf8-595b-4022-a972-29683d230c91'
+,p_name => 'P3010_ID'
+,p_type => 'HIDDEN'
+,p_required => false
+,p_is_temp => false
+,p_condition_type => 'ALWAYS'
+,p_col_span => 0
+,p_seq => 1
+,p_start_new_row => true
+,p_read_only_type => 'NEVER'
+,p_id_source => 10
+,p_protection_level => 'N'
+);
+perform button.f_create_button(
+p_id => '5f8c7501-af33-42a6-870c-620938b78cfb'
+,p_id_page => '0afeb069-1c8f-4f63-98d6-d13eab2ed343'
+,p_id_region => '17d2d351-882b-4e8b-87a4-4c06e9ec37c9'
+,p_sequence => 3
+,p_name => 'SAVE'
+,p_static_id => 'SAVE'
+,p_alias => 'Сохранить'
+,p_condition_type => 'ITEM_IS_NOT_NULL'
+,p_condition_first => 'P3010_ID'
+,p_redirect_url => 'javascript:jsAPI.submit({ PAGE: ''3010'', REQUEST: ''SAVE'' })'
+,p_position => 'right-body'
+,p_class => 'btn-primary'
+,p_location => 'REGION'
+,p_button_action => 'REDIRECT'
+,p_id_source => 10
+,p_skip_validations => false
+);
+perform button.f_create_button(
+p_id => '853bb1ea-e365-4a2f-9350-7839d3ce322f'
+,p_id_page => '0afeb069-1c8f-4f63-98d6-d13eab2ed343'
+,p_id_region => '17d2d351-882b-4e8b-87a4-4c06e9ec37c9'
+,p_sequence => 1
+,p_name => 'CANCEL'
+,p_static_id => 'CANCEL'
+,p_alias => 'Отмена'
+,p_condition_type => 'ALWAYS'
+,p_redirect_url => 'javascript:jsAPI.modal.close()'
+,p_position => 'left-body'
+,p_class => 'btn-light'
+,p_location => 'REGION'
+,p_button_action => 'REDIRECT'
+,p_id_source => 10
+,p_skip_validations => false
+);
+perform button.f_create_button(
+p_id => '12b7953d-ed25-4f79-8b42-2290fe7b0880'
+,p_id_page => '0afeb069-1c8f-4f63-98d6-d13eab2ed343'
+,p_id_region => '17d2d351-882b-4e8b-87a4-4c06e9ec37c9'
+,p_sequence => 4
+,p_name => 'COPY'
+,p_static_id => 'COPY'
+,p_alias => 'Копировать'
+,p_condition_type => 'ITEM_IS_NOT_NULL'
+,p_condition_first => 'P3010_ID'
+,p_redirect_url => 'javascript:jsAPI.submit({ PAGE: ''3010'', REQUEST: ''COPY'' }, {onSuccess: function(){jsAPI.modal.close();jsAPI.reload();}})'
+,p_position => 'right-body'
+,p_class => 'btn-light'
+,p_location => 'REGION'
+,p_button_action => 'REDIRECT'
+,p_id_source => 10
+,p_skip_validations => false
+);
+perform button.f_create_button(
+p_id => 'aac40fe9-9a4a-4f7b-a92d-03470533daf9'
+,p_id_page => '0afeb069-1c8f-4f63-98d6-d13eab2ed343'
+,p_id_region => '17d2d351-882b-4e8b-87a4-4c06e9ec37c9'
+,p_sequence => 5
+,p_name => 'CREATE'
+,p_static_id => 'CREATE'
+,p_alias => 'Создать'
+,p_condition_type => 'ITEM_IS_NULL'
+,p_condition_first => 'P3010_ID'
+,p_redirect_url => 'javascript:jsAPI.submit({ PAGE: ''3010'', REQUEST: ''CREATE'' }, {onSuccess: function(){jsAPI.modal.close();jsAPI.reload();}})'
+,p_position => 'right-body'
+,p_class => 'btn-primary'
+,p_location => 'REGION'
+,p_button_action => 'REDIRECT'
+,p_id_source => 10
+,p_skip_validations => false
+);
+perform button.f_create_button(
+p_id => '9dede01f-b4d5-4a2b-b529-777897292b59'
+,p_id_page => '0afeb069-1c8f-4f63-98d6-d13eab2ed343'
+,p_id_region => '17d2d351-882b-4e8b-87a4-4c06e9ec37c9'
+,p_sequence => 2
+,p_name => 'DELETE'
+,p_static_id => 'DELETE'
+,p_alias => 'Удалить'
+,p_condition_type => 'ITEM_IS_NOT_NULL'
+,p_condition_first => 'P3010_ID'
+,p_redirect_url => 'javascript:jsAPI.submit({ PAGE: ''3010'', REQUEST: ''DELETE'' }, {onSuccess: function(){jsAPI.modal.close();jsAPI.reload();}})'
+,p_position => 'left-body'
+,p_class => 'mdi mdi-delete btn-danger'
+,p_location => 'REGION'
+,p_button_action => 'REDIRECT'
+,p_id_source => 10
+);
+call page.p_create_page_processing(
+p_id => 'd6209005-988a-414c-9b98-e5828d10bb01'
+,p_id_page => '0afeb069-1c8f-4f63-98d6-d13eab2ed343'
+,p_process_seq => 1
+,p_process_name => 'DELETE_PARAM'
+,p_process_type => 'PROCESS'
+,p_request_name => 'DELETE'
+,p_success_message => 'Параметр удален'
+,p_process_code => 'call pref.p_delete_param($1)'
+,p_input_parameters => '{P3010_ID}'
+,p_condition_type => 'ALWAYS'
+,p_accept_modal => false
+,p_commit_tx => false
+,p_id_source => 10
+,p_source_type => 'SQL'
+);
+call page.p_create_page_processing(
+p_id => '76137708-7abb-4226-b2ee-02b18d1238cd'
+,p_id_page => '0afeb069-1c8f-4f63-98d6-d13eab2ed343'
+,p_process_seq => 1
+,p_process_name => 'UPDATE_PARAM'
+,p_process_type => 'PROCESS'
+,p_request_name => 'SAVE'
+,p_success_message => 'Параметр обновлен'
+,p_process_code => 'CALL pref.p_update_param
+	(
+      p_id => $1,
+      p_code => $2,
+      p_name => $3,
+      p_desc1 => $4,
+      p_c1 => $5,
+      p_n1=> $6, 
+ 	  p_d1 => $7,
+      p_user => users.f$_usr_id($8)
+    );'
+,p_input_parameters => '{P3010_ID,P3010_CODE,P3010_NAME,P3010_DESC1,P3010_C1,P3010_N1,P3010_D1,APP_USER}'
+,p_condition_type => 'ALWAYS'
+,p_accept_modal => false
+,p_commit_tx => false
+,p_id_source => 10
+,p_source_type => 'SQL'
+);
+call page.p_create_page_processing(
+p_id => '76109a3f-99db-4598-9e53-98defa563d02'
+,p_id_page => '0afeb069-1c8f-4f63-98d6-d13eab2ed343'
+,p_process_seq => 1
+,p_process_name => 'GET_PARAMETER'
+,p_process_type => 'SHOW'
+,p_process_code => 'SELECT 
+  code,
+  NAME,
+  desc1,
+  c1,
+  n1::varchar,
+  d1
+FROM  pref.t_parameters p
+WHERE p.id = $1'
+,p_input_parameters => '{P3010_ID}'
+,p_output_parameters => '{P3010_CODE,P3010_NAME,P3010_DESC1,P3010_C1,P3010_N1,P3010_D1}'
+,p_condition_type => 'ITEM_IS_NOT_NULL'
+,p_condition_first => 'P3010_ID'
+,p_accept_modal => false
+,p_commit_tx => false
+,p_id_source => 10
+,p_source_type => 'SQL'
+);
+call page.p_create_page_processing(
+p_id => 'f92ed2c9-182e-476f-9891-f9c675fe35a1'
+,p_id_page => '0afeb069-1c8f-4f63-98d6-d13eab2ed343'
+,p_process_seq => 1
+,p_process_name => 'CREATE_PARAM'
+,p_process_type => 'PROCESS'
+,p_request_name => 'CREATE'
+,p_success_message => 'Параметр создан'
+,p_process_code => 'SELECT pref.f_insert_param
+	(
+      p_code => $1,
+      p_name => $2,
+      p_created_by => users.f$_usr_id($3),
+	  p_desc1 => $4,
+      p_c1 =>$5,
+      p_n1 => $6,
+      p_d1 => $7
+    );'
+,p_input_parameters => '{P3010_CODE,P3010_NAME,APP_USER,P3010_DESC1,P3010_C1,P3010_N1,P3010_D1}'
+,p_condition_type => 'ALWAYS'
+,p_accept_modal => false
+,p_commit_tx => false
+,p_id_source => 10
+,p_source_type => 'SQL'
+);
+call page.p_create_page_processing(
+p_id => '55208d5d-8423-4246-9e17-5f85dd5ecaa8'
+,p_id_page => '0afeb069-1c8f-4f63-98d6-d13eab2ed343'
+,p_process_seq => 1
+,p_process_name => 'COPY_PARAM'
+,p_process_type => 'PROCESS'
+,p_request_name => 'COPY'
+,p_success_message => 'Параметр скопирован'
+,p_process_code => 'SELECT pref.f_insert_param
+	(
+      p_code => $1,
+      p_name => $2,
+      p_created_by => users.f$_usr_id($3),
+	  p_desc1 => $4,
+      p_c1 =>$5,
+      p_n1 => $6,
+      p_d1 => $7
+    );'
+,p_input_parameters => '{P3010_CODE,P3010_NAME,APP_USER,P3010_DESC1,P3010_C1,P3010_N1,P3010_D1}'
+,p_condition_type => 'ALWAYS'
+,p_accept_modal => false
+,p_commit_tx => false
+,p_id_source => 10
+,p_source_type => 'SQL'
+);
+if exists(select from page.t_folders where id = 15) then
+call page.p_add_page_to_folder(
+p_id_folder => 15
+,p_page_num => 3010
+);
+end if;
+END;
+$xrad_exp$
